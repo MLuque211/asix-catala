@@ -18,7 +18,7 @@
                 <li><a href="#horari">Enllaç a secció: Horari</a></li>
                 <li><a href="#horari_ASIX_A">Enllaç a secció: Grup A</a></li>
                 <li><a href="#horari_ASIX_B">Enllaç a secció: Grup B</a></li>
-                <li><a href="../../Imatges/doc.pdf" download="doc.pdf">Descarregar pdf</a></li>
+                <li><a href="../Imatges/doc.pdf" download="doc.pdf">Descarregar pdf</a></li>
                 <li><a href="mailto:jordi.puig@exemple.cat">Contacte per email</a></li>
                 <li><a href="tel:+34935550199">Contacte telefònic</a></li>
             </ul>

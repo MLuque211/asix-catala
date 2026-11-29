@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ICV Components.cat - La teva botiga de tecnologia</title>
+    <meta name="description" content="Botiga tecnològica" />
+    <link rel="icon" href="../Imatges/001.jpg" />
 </head>
 <body>
     <header>

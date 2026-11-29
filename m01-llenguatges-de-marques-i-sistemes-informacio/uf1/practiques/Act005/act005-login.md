@@ -17,7 +17,7 @@
             </figure>
             <br>
             <p>
-                <a href="./Exercici2.3.html">&larr; Torna a la pàgina principal</a>
+                <a href="./act005-resolucio.html">&larr; Torna a la pàgina principal</a>
             </p>
         </section>
     </main>
