@@ -1,0 +1,34 @@
+/* SOLUCIONARI · FLEXBOX + MEDIA QUERIES */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #233047; background: #f3f6fb; line-height: 1.55; }
+.contenidor { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+.capcalera { padding: 44px 0; color: white; background: #263e71; }
+.marca { font-size: 12px; font-weight: bold; letter-spacing: 2px; color: #b9dcff; }
+h1 { margin: 8px 0; font-size: clamp(26px, 4vw, 38px); }
+.subtitol { margin: 0; color: #dce8ff; }
+main { padding-top: 38px; padding-bottom: 42px; }
+h2 { margin-bottom: 4px; }
+.introduccio { margin-top: 0; margin-bottom: 22px; color: #58667b; }
+.targeta { padding: 28px; border: 1px solid #dce4f0; border-radius: 14px; background: white; box-shadow: 0 6px 18px rgba(31, 51, 88, .07); }
+.targeta h3 { margin: 12px 0 8px; font-size: 25px; }
+.targeta p { margin: 0 0 22px; }
+.etiqueta { font-weight: bold; text-transform: uppercase; font-size: 11px; letter-spacing: 1.2px; color: #486fb0; }
+.peu-targeta { display: inline-block; padding: 6px 12px; background: #e7eefb; border-radius: 20px; color: #2a4d87; font-size: 12px; font-weight: bold; }
+.nota { margin-top: 28px; padding: 16px 20px; border-left: 4px solid #5c83c9; background: #e8eef9; }
+.peu-pagina { padding: 22px 20px; text-align: center; font-size: 13px; color: #69758c; }
+
+.targetes {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.targeta { flex: 1 1 calc((100% - 40px) / 3); }
+
+@media (max-width: 900px) {
+  .targeta { flex: 1 1 calc((100% - 20px) / 2); }
+}
+@media (max-width: 600px) {
+  .targetes { flex-direction: column; }
+  .targeta { flex: 1 1 100%; width: 100%; }
+}

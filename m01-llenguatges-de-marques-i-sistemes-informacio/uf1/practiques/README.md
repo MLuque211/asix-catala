@@ -232,3 +232,21 @@ Crea una enquesta èpica fent ús d’un formulari HTML. L’enquesta ha d’inc
 - **Etiquetes que s'han fet servir:** [act009-etiquetes.md](./Act009/act009-etiquetes.md)
 - **Act009 en md:** [act009-resolucio.md](./Act009/act009-resolucio.md)
 - **Act009 en html:** [act009-resolucio.html](./Act009/act009-resolucio.html)
+
+
+## Bloc 5: Disseny responsive i CSS3 (projecte integrador)
+
+### Activitat 10: "Portafolis Web Responsive"
+Crea un lloc web multipàgina amb HTML5 semàntic i CSS3 responsive (`mobile-first`, variables CSS, Flexbox, media queries i validació nativa de formularis):
+
+* **3 pàgines enllaçades:** `act010-index.html` (presentació, habilitats, descàrregues i bloc `autor`), `act010-projectes.html` (galeria en Flexbox, taula comparativa, àudio `<audio>`, detalls i col·laboració) i `act010-contacte.html` (formulari `POST` amb `required`, `minlength`, `maxlength` i casella de condicions).
+* **Full d'estil compartit (`estils.css`):** variables a `:root`/`html`, `scroll-behavior: smooth`, taula amb embolcall scrollable, submenús interns i punts de tall a `768px` i `1024px`.
+* **Recursos externs:** carpeta `../recursos/` (imatges, PDF/HTML de descàrrega i àudio MP3).
+
+**Resolucions:**
+- **Etiquetes que s'han fet servir:** [act010-etiquetes.md](./Act010/act010-etiquetes.md)
+- **Índex:** [act010-index.html](./Act010/act010-index.html)
+- **Projectes:** [act010-projectes.html](./Act010/act010-projectes.html)
+- **Contacte:** [act010-contacte.html](./Act010/act010-contacte.html)
+- **Estils CSS:** [estils.css](./Act010/estils.css)
+

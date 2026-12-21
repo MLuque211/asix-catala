@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Activitat 4: Torneig d'Esports i Frisbee</title>
         <meta name="description" content="Torneig d'eSports i Ultimate Frisbee a Granollers" />
-        <link rel="icon" href="../Imatges/001.jpg" />
+        <link rel="icon" href="../recursos/001.jpg" />
     </head>
     <body>
     <header>
@@ -140,7 +140,7 @@
                     <tr>
                         <td>
                             <figure>
-                                <img src="../Imatges/009_sharks.png" alt="Logo Sharks Ultimate" width="40">
+                                <img src="../recursos/009_sharks.png" alt="Logo Sharks Ultimate" width="40">
                                 <figcaption>Sharks</figcaption>
                             </figure>
                         </td>
@@ -151,7 +151,7 @@
                     <tr>
                         <td>
                             <figure>
-                                <img src="../Imatges/005_cacahuet.png" alt="Logo El vell cacahuet" width="40">
+                                <img src="../recursos/005_cacahuet.png" alt="Logo El vell cacahuet" width="40">
                                 <figcaption>Cacahuet</figcaption>
                             </figure>
                         </td>
@@ -162,7 +162,7 @@
                     <tr>
                         <td>
                             <figure>
-                                <img src="../Imatges/006_flyers.png" alt="Logo Flyers Granollers" width="40">
+                                <img src="../recursos/006_flyers.png" alt="Logo Flyers Granollers" width="40">
                                 <figcaption>Flyers</figcaption>
                             </figure>
                         </td>
@@ -173,7 +173,7 @@
                     <tr>
                         <td>
                             <figure>
-                                <img src="../Imatges/007_ponent.png" alt="Logo Disc de PONENT" width="40">
+                                <img src="../recursos/007_ponent.png" alt="Logo Disc de PONENT" width="40">
                                 <figcaption>Ponent</figcaption>
                             </figure>
                         </td>
@@ -184,7 +184,7 @@
                     <tr>
                         <td>
                             <figure>
-                                <img src="../Imatges/008_valles.png" alt="Logo Ultimate Vallès" width="40">
+                                <img src="../recursos/008_valles.png" alt="Logo Ultimate Vallès" width="40">
                                 <figcaption>Vallès</figcaption>
                             </figure>
                         </td>
@@ -195,7 +195,7 @@
                     <tr>
                         <td>
                             <figure>
-                                <img src="../Imatges/004_fastuc.png" alt="Logo El nou fastuc" width="40">
+                                <img src="../recursos/004_fastuc.png" alt="Logo El nou fastuc" width="40">
                                 <figcaption>Fastuc</figcaption>
                             </figure>
                         </td>

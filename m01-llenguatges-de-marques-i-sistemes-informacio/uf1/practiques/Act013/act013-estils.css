@@ -1,0 +1,433 @@
+/* VARIABLES GLOBALS */
+*,
+*::before,
+*::after {
+    box-sizing: border-box; /* Dins l'alçad i amplada global inclou el padding i border */
+    margin: 0; /* Reinicia marges exteriors per defecte */
+    padding: 0; /* Reinicia farcit interior per defecte */
+}
+html { /* Element arrel del document HTML */
+    scroll-behavior: smooth; /* Evita saltar de cop cap a la secció (scroll automàtic suau) */
+    font-size: 16px; /* Mida base de la lletra */
+    /* Creació d'àlies pels colors (el "var(àlies)" posterior els llegeix i aplica) */
+    --color-fons: #f4f6f9; /* Gris molt clar: color pel fons general i també text sobre fons fosc */
+    --color-superficie: #ffffff; /* Blanc pur: color per a superfícies */
+    --color-primari: #1e293b; /* Blau marí molt fosc: color estil primari */
+    --color-accent: #0f766e; /* Verd blavós: color pel contrast */
+    --color-accent-hover: #115e59; /* Verd blavós (més fosc): color al posicionar-se sobre botó (hover) */
+    --color-text: #1f2937; /* Grgis carbó molt fosc: color principal del text */
+    --color-text-suau: #4b5563; /* Gris mitjà: color secundari del text */
+    --color-vora: #cbd5e1; /* Gris clar blavós: color per les vores */
+    --fons-aside: #ecfdf5; /* Verd menta molt pàlid: color pel fons de l'aside */
+    --radi: 8px; /* Cantonades arrodonides */
+    --amplada-maxima: 1100px; /* Amplada màxima del contingut */
+}
+body { /* Cos global compartit per totes les pàgines */
+    font-family: "Segoe UI", Roboto, Helvetica, Arial; /* Tipografies per defecte en Windows, Android, Mac, i alternativa (si no troba les anteriors) */
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-fons);
+    overflow-x: hidden; /* Evita desplaçament horitzontal no desitjat */
+}
+img,
+audio { /* Evita que les imatges i àudios es desbordin del contenidor */
+    max-width: 100%;
+}
+img { /* Evita que les imatges es deformin */
+    height: auto;
+    display: block;
+}
+a { /* Enllaços generals amb el color verd blavós */
+    color: var(--color-accent);
+}
+a:hover,
+a:focus-visible { /* Estat actiu al passar el ratolí o teclat */
+    color: var(--color-accent-hover);
+}
+
+
+/* MENÚ PRINCIPAL */
+header { /* Capçalera compartida per totes les pàgines */
+    background-color: var(--color-primari);
+    border-bottom: 1px solid var(--color-vora);
+    padding: 1.25rem 1.5rem;
+}
+.navegació_principal { /* Etiqueta conjunta per centrar i organitzar títol, subtítol i menú */
+    max-width: var(--amplada-maxima);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.navegació_principal h1 { /* Etiqueta conjunta per a títol principal */
+    font-size: 1.75rem;
+    color: var(--color-fons);
+    margin-bottom: 0.25rem;
+}
+.navegació_principal > div > p { /* Etiqueta conjunta per a subtítol descriptiu */
+    color: var(--color-vora);
+    font-size: 0.95rem;
+}
+.navegació_principal nav ul { /* Etiqueta conjunta per a la llista d'enllaços del menú principal */
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.navegació_principal nav a { /* Etiqueta conjunta per a cada enllaç del menú principal */
+    display: inline-block; /* Manté el format de botó i permet aplicar padding */
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--color-accent);
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-accent);
+    padding: 0.5rem 0.9rem;
+    border-radius: var(--radi);
+    transition: background-color 2s ease, color 2s ease, border-color 2s ease; /* Transició suau de colors al passar el ratolí o teclat */
+}
+.navegació_principal nav a:hover, /* Estat actiu al passar el ratolí */
+.navegació_principal nav a:focus-visible, /* Estat actiu al passar el teclat */
+.navegació_principal nav a.actiu { /* Serveix per mantenir actiu el color de la pàgina en la que estàs situat */
+    background-color: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
+    color: var(--color-fons);
+}
+
+/* "MAIN" I "SECTIONS" */
+main { /* Contingut principal compartit per totes les pàgines */
+    max-width: var(--amplada-maxima);
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+section { /* Separació veritcal entre "sections" */
+    margin-bottom: 3rem;
+}
+h2 { /* Etiqueta per a títols h2 de "section" amb línia inferior */
+    font-size: 1.45rem;
+    color: var(--color-primari);
+    margin-bottom: 1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--color-vora);
+}
+h3 { /* Etiqueta per a títols h3 de "section" */
+    font-size: 1.15rem;
+    color: var(--color-primari);
+    margin-bottom: 0.6rem;
+}
+.subnav-projectes ul { /* Etiqueta conjunta del submenú intern (llista flexible) */
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+.subnav-projectes a { /* Etiqueta conjunta per a cada enllaç del submenú intern */
+    display: inline-block;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: var(--radi);
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-vora);
+    color: var(--color-text);
+    transition: background-color 2s ease, color 2s ease, border-color 2s ease; /* Transició suau de colors al passar el ratolí o teclat */
+}
+.subnav-projectes a:hover, /* Estat actiu al passar el ratolí (canvi de contrast)*/
+.subnav-projectes a:focus-visible { /* Estat actiu al passar el teclat (canvi de contrast) */
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-fons);
+}
+
+
+/* GALERIA DE PROJECTES (FLEXBOX) */
+.llistat-projectes { /* Etiqueta conjunta per a la llista de projectes (contenidor flexible) */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.galeria-projectes { /* Etiqueta conjunta per a la galeria de projectes (mòbil en columnes) */
+    width: 100%;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(30, 41, 59, 0.06);
+}
+.galeria-projectes figure { /* Etiqueta conjunta per a l'espai inferior entre la figura i text */
+    margin-bottom: 0.9rem;
+}
+.galeria-projectes figure img { /* Etiqueta conjunta per a la imatge del projecte (adaptada a l'amplada) */
+    width: 100%;
+    border-radius: var(--radi);
+    margin-bottom: 0.5rem;
+    border: 1px solid var(--color-vora);
+}
+.galeria-projectes figcaption { /* Etiqueta conjunta per al peu de foto de cada projecte */
+    font-size: 0.88rem;
+    color: var(--color-text-suau);
+}
+.galeria-projectes > p { /* Etiqueta conjunta per a la descripció final de cada projecte */
+    margin-bottom: 1rem;
+    color: var(--color-text);
+}
+.enllac-detall { /* Botó per anar directament als detalls ampliats */
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--color-accent);
+    color: var(--color-fons);
+    padding: 0.5rem 0.95rem;
+    border-radius: var(--radi);
+    transition: background-color 2s ease, color 2s ease;
+}
+.enllac-detall:hover, /* Estat actiu al passar el ratolí (canvi de contrast)*/
+.enllac-detall:focus-visible { /* Estat actiu al passar el teclat (canvi de contrast) */
+    background-color: var(--color-accent-hover);
+    color: var(--color-fons);
+}
+
+
+/* TAULA COMPARATIVA */
+.taula-embolcall { /* Etiqueta conjunta per a l'embolcall de la taula comparativa (scroll horitzontal en pantalles petites) */
+    overflow-x: auto;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+}
+table { /* Etiqueta per a la taula comparativa amb amplada mínima per evitar desbordaments */
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+}
+caption { /* Etiqueta per al títol */
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-text-suau);
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--color-vora);
+}
+th,
+td { /* Etiqueta per a les cel·les */
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-vora);
+}
+thead th { /* Etiqueta per a les cel·les amb color fosc per diferenciar-les */
+    background-color: var(--color-primari);
+    color: var(--color-fons);
+    font-weight: 600;
+}
+tbody th { /* Etiqueta per a les cel·les laterals de cada fila (color diferenciat) */
+    background-color: var(--color-fons);
+    color: var(--color-primari);
+}
+tbody tr:hover { /* Estat actiu al passar el ratolí per sobre (ressaltat suau) */
+    background-color: #eef2f6;
+}
+
+/* ÀUDIO, "SECTION" DETALLS I ASIDE */
+#peca { /* Etiqueta específica per a la caixa (contenidor) multimèdia */
+background-color: var(--color-superficie);
+border: 1px solid var(--color-vora);
+border-radius: var(--radi);
+padding: 1.5rem;
+}
+#peca p { /* Etiqueta específica que separa el text del reproductor */
+margin-bottom: 1rem;
+}
+#peca audio { /* Etiqueta específica per a l'amplada del reproductor */
+width: 100%;
+max-width: 500px;
+}
+.llistat-detalls { /* Etiqueta conjunta per al contenedor de "detalls ampliats" */
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.bloc-detall { /* Contenidor individual amb vora esquerra destacada */
+    background-color: var(--color-superficie);
+    border-left: 4px solid var(--color-accent);
+    border-top: 1px solid var(--color-vora);
+    border-right: 1px solid var(--color-vora);
+    border-bottom: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+    padding: 1.15rem 1.25rem;
+}
+.bloc-detall p { /* Etiqueta conjunta per a l'espai inferior entre text i contenidor */
+    margin-bottom: 0.6rem;
+}
+.caixa-collaboracio { /* Etiqueta conjunta per a la caixa de col·laboració */
+    background-color: var(--fons-aside);
+    border: 1px solid var(--color-vora);
+    border-left: 4px solid var(--color-accent);
+    border-radius: var(--radi);
+    padding: 1.5rem;
+}
+
+
+/* PEU DE PÀGINA */
+footer { /* Etiqueta per al peu de pàgina compartit per totes les pàgines */
+    background-color: var(--color-superficie);
+    border-top: 1px solid var(--color-vora);
+    padding: 1.5rem;
+    text-align: center;
+    color: var(--color-text-suau);
+    font-size: 0.9rem;
+}
+footer p + p { /* Etiqueta per la separació entre copyright i enllaç */
+    margin-top: 0.35rem;
+}
+
+
+/* FORMULARI */
+form { /* Etiqueta per al marc principal */
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+    padding: 1.5rem;
+    box-shadow: 0 2px 6px rgba(30, 41, 59, 0.06);
+}
+fieldset { /* Etiqueta per a l'agrupació visual dels camps */
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+legend { /* Etiqueta per al titol */
+    font-weight: 600;
+    color: var(--color-primari);
+    padding: 0 0.5rem;
+}
+.camp-formulari { /* Etiqueta conjunta per al contenidor vertical */
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+label { /* Etiqueta per al text del camp del formulari */
+    font-weight: 600;
+    color: var(--color-text);
+    font-size: 0.95rem;
+}
+input[type="text"],
+input[type="email"],
+select,
+textarea { /* Camps de text, correu electrònic, llista desplegable i àrea de text */
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--color-text);
+    background-color: var(--color-fons);
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+}
+textarea { /* Etiqueta per a l'àrea de text (permet redimensionar verticalment) */
+    resize: vertical;
+    min-height: 120px;
+}
+.camp-checkbox { /* Etiqueta conjunta per al camp de verificació (fila flexible)*/
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+.camp-checkbox input[type="checkbox"] { /* Casella de verificació dins del contenidor (mida, color i alineació) */
+    margin-top: 0.25rem;
+    width: 1.1rem;
+    height: 1.1rem;
+    flex-shrink: 0;
+    accent-color: var(--color-accent);
+}
+.camp-checkbox label { /* Text de la casella dins del contenidor (més fi i lleugerament més petit) */
+    font-weight: 400;
+    font-size: 0.92rem;
+}
+.accions-formulari { /* Alineació del botó d'enviament a la dreta per evitar que l'usuari li dongui sense voler */
+    display: flex;
+    justify-content: flex-end;
+}
+.boto-enviar { /* Característiques generals del botó d'enviament */
+    background-color: var(--color-accent);
+    color: var(--color-fons);
+    border: none;
+    border-radius: var(--radi);
+    padding: 0.75rem 1.5rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 2s ease, color 2s ease;
+}
+.boto-enviar:hover, /* Estat actiu al passar el ratolí (canvi de contrast; contrari a la resta) */
+.boto-enviar:focus-visible { /* Estat actiu al passar el teclat (canvi de contrast; contrari a la resta)*/
+    background-color: var(--color-fons);
+    color: var(--color-accent);
+}
+
+
+/* ELEMENTS D'ÍNDEX */
+.imatge-portada { /* Per centrar la imatge de presentació i el text del peu de foto */
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 420px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+    padding: 0.75rem;
+    text-align: center;
+}
+.imatge-portada img { /* Imatge de portada amb amplada completa i cantonades arrodonides */
+    width: 100%;
+    border-radius: var(--radi);
+    margin-bottom: 0.5rem;
+}
+.imatge-portada figcaption { /* Peu de foto amb lletra més petita i color suau */
+    font-size: 0.88rem;
+    color: var(--color-text-suau);
+}
+.llista-agrupada { /* Etiqueta conjunta per a la llista (informació) agrupada */
+    list-style: none;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-vora);
+    border-radius: var(--radi);
+    overflow: hidden;
+    margin-top: 0.75rem;
+}
+.llista-agrupada li { /* Separador entre elemnents de la llista (informació) agrupada */
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--color-vora);
+}
+
+/* MEDIA QUERIES (tota l'estructura està pensada per a mòbil, per tant només especifiquem tauleta i pantalles grans) */
+@media (min-width: 768px) { /* Tauleta: 2 targetes per fila */
+    .navegació_principal { /* Capçalera en horitzontal */
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .galeria-projectes { /* Dos columnes amb descompte del gap (es troba en el contenidor pare) entre elles */
+        width: calc(50% - 0.75rem);
+    }
+    .llistat-detalls { /* Els blocs de "detall" seran flexibles */
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .bloc-detall { /* Dos columnes de "detalls" */
+        width: calc(50% - 0.5rem);
+    }
+}
+@media (min-width: 1024px) { /* Escriptori: 3 targetes per fila */
+    .navegació_principal h1 { /* Adapta el títol principal */
+        font-size: 2.1rem;
+    }
+    .galeria-projectes { /* Tres columnes amb descompte del gap (es troba en el contenidor pare) entre columnes */
+        width: calc(33.333% - 1rem);
+    }
+    .bloc-detall { /* Tres columnes de "detalls" */
+        width: calc(33.333% - 0.67rem);
+    }
+}

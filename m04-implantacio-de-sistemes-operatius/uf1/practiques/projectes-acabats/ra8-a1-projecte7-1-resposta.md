@@ -72,7 +72,6 @@ Ara que ja ho tenim enllestit, podem començar la pràctica com a tal.
 Obrim el programa NTLite. Li agreguem (_"Add File"_) l'ISO de Windows 10 que ja tenim preparada. Escollim quina de totes les opcions de Windows disponibles que tenim hem de triar. Com que estem en un ambient acadèmic s'ha escollit el "Windows 10 Pro N". En la imatge apareix triat el Windows 10 Pro de quan es va fer l'activitat per primera vegada. Quan es va intentar accedir per segona vegada (tot i haver fet instantàneas) no s'obria el programa. Així que es va haver de fer tot per segona vegada. Aquesta és la raó per la qual quan arribem a la creació de l'ISO apareixerà el Windows 10 Pro N. L'avantatge de tornar-ho a fer ha estat que ja teníem les captures de pantalla fetes i ha sigut molt més ràpid trobar les especificacions necessàries, que no pas la primera vegada.
 
 Un cop triat el Windows apareix un missatge que diu: _"Creates a new copy of a reference image..."_, això indica que crearà una còpia en el subdirectori de NTLite per poder treballar en ella. En aquest punt s'obren ja tots els arxius que (aparentment) es poden modificar. Posteriorment es veurà que hi ha opcions que estan limitades.
-<br>
 
 ![ra8-a1-149-projecte7-1](./img/ra8-a1-149-projecte7-1.png)
 

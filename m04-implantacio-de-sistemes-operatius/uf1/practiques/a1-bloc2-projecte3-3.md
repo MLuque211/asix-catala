@@ -1,4 +1,4 @@
-# Projecte 3.3: Pràctica guiada - Navegant pel sistema de fitxers de Linux (nivell inicial)
+# Projecte 3.3 - Pràctica guiada: Navegant pel sistema de fitxers de Linux (nivell inicial)
 
 ## Activitat 1. Explorant el teu entorn
 1. Mostra el contingut del teu directori amb `ls`.

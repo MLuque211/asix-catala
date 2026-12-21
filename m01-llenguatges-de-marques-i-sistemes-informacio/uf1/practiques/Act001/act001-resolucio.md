@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Activitat 1: El Blog d'en Pol</title>
         <meta name="description" content="Presentació personal a classe" />
-        <link rel="icon" href="../Imatges/001.jpg" />
+        <link rel="icon" href="../recursos/001.jpg" />
     </head>
     <body>
     <header>    <!-- Header principal del blog-->

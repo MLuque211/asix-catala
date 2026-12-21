@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inscripció a un curs online</title>
     <meta name="description" content="Incripció a un curs de ciberseguretat" />
-    <link rel="icon" href="../Imatges/001.jpg" />
+    <link rel="icon" href="../recursos/001.jpg" />
 </head>
 <body>
     <header>
         <figure>
-            <img src="../Imatges/021_CursCiberseguretat.png" alt="Curs ciberseguretat" width="150">
+            <img src="../recursos/021_CursCiberseguretat.png" alt="Curs ciberseguretat" width="150">
         </figure>
         <h1>Inscripció al Curs de Ciberseguretat</h1>
     </header>

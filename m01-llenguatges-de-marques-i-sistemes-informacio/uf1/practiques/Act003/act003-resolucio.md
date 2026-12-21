@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Activitat 3: El teu horari de classes</title>
         <meta name="description" content="Horari d'ASIX I" />
-        <link rel="icon" href="../Imatges/001.jpg" />
+        <link rel="icon" href="../recursos/001.jpg" />
     </head>
     <body>
     <header>    <!-- Header principal del blog-->
@@ -13,7 +13,7 @@
         <p>Aquí podeu trobar els diferents sistemes per visualitzar-lo:</p>
         <nav>    <!-- Navegació interna-->
             <ul>
-                <li><a href="./horaris_general.html">Enllaç intern</a></li>
+                <li><a href="./horaris-general.html">Enllaç intern</a></li>
                 <li><a href="https://moodle.iescarlesvallbona.cat/mod/resource/view.php?id=212307">Enllaç extern</a></li>
                 <li><a href="#horari">Enllaç a secció: Horari</a></li>
                 <li><a href="#horari_ASIX_A">Enllaç a secció: Grup A</a></li>

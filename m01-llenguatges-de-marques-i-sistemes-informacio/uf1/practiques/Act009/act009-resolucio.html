@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Enquesta definitiva de Superherois</title>
     <meta name="description" content="Enquesta definitiva de Superherois" />
-    <link rel="icon" href="../Imatges/001.jpg" />
+    <link rel="icon" href="../recursos/001.jpg" />
 </head>
 <body>
     <header>

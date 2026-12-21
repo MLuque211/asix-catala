@@ -1,4 +1,4 @@
-# Projecte 3.1: MISSIÓ: ADMINISTRADOR LINUX
+# Projecte 3.1 - MISSIÓ: ADMINISTRADOR LINUX
 
 ## Situació
 

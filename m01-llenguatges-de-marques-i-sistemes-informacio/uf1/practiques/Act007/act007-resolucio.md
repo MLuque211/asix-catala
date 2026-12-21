@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El Búnquer - Stanislav Petrov (5x123)</title>
     <meta name="description" content="Pàgina dedicada al programa El Búnquer amb en Peyu, en Jair Domínguez i la Neus Rossell">
-    <link rel="icon" href="../Imatges/001.jpg">
+    <link rel="icon" href="../recursos/001.jpg">
 </head>
 <body>
     <header>
         <figure>
-            <img src="../Imatges/016_bunker.png" alt="Logo oficial del programa El Búnquer" width="150">
+            <img src="../recursos/016_bunker.png" alt="Logo oficial del programa El Búnquer" width="150">
         </figure>
         <h1>El Búnquer</h1>
         <p>Amb <strong>Lluís Jutglar Calvés (Peyu)</strong>, <strong>Jair Domínguez</strong> i <strong>Neus Rossell</strong></p>
@@ -55,15 +55,15 @@
                 <h2>2. Galeria de Moments</h2>
             </header>
             <figure>
-                <img src="../Imatges/017_Stanislav_Petrov.png" alt="Fotografia de Stanislav Petrov" width="400">
+                <img src="../recursos/017_Stanislav_Petrov.png" alt="Fotografia de Stanislav Petrov" width="400">
                 <figcaption><strong>Stanislav Petrov:</strong> L'home que va salvar el món sense prémer el botó vermell de contraatac nuclear la tardor de 1983.</figcaption>
             </figure>
             <figure>
-                <img src="../Imatges/018_Mariona_Escoda.png" alt="La cantant Mariona Escoda al plató d'El Búnquer" width="400">
+                <img src="../recursos/018_Mariona_Escoda.png" alt="La cantant Mariona Escoda al plató d'El Búnquer" width="400">
                 <figcaption><strong>Convidada especial:</strong> La cantant Mariona Escoda (guanyadora d'Eufòria) conversant amb el equip sobre les seves aficions com el maquetisme.</figcaption>
             </figure>
             <figure>
-                <img src="../Imatges/019_Neus_Rossell.png" alt="La Neus Rossell al piano durant la prova musical" width="400">
+                <img src="../recursos/019_Neus_Rossell.png" alt="La Neus Rossell al piano durant la prova musical" width="400">
                 <figcaption><strong>El concurs d'El Búnquer:</strong> La Neus Rossell al piano posant a prova els coneixements del públic assistent al plató.</figcaption>
             </figure>
         </section>
@@ -73,7 +73,7 @@
             </header>
             <p>Escolta el fragment en què en Jair Domínguez i en Peyu narren el moment crític de la nit del 26 de setembre de 1983:</p>
             <audio controls>
-                <source src="../Imatges/020_resum.mp3" type="audio/mp3">
+                <source src="../recursos/020_resum.mp3" type="audio/mp3">
             </audio>
         </section>
         <section id="multimedia-extra">

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ca"> <!-- Idioma seleccionat en català -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projectes</title>
+    <meta name="description" content="Mostra dels meus projectes">
+    <meta name="author" content="Sergi Soler"> <!-- Autor inventat -->
+    <link rel="icon" href="../recursos/001.jpg"> <!-- Imatge inicial personalitzada de la pàgina -->
+    <link rel="stylesheet" href="./act013-estils.css"> <!-- Connexió amb el css -->
+</head>
+<body id="top"> <!-- Cos de la web amb id conjunt serveix per pujar al principi de la pàgina des del botó del footer -->
+    <header> <!-- Capçalera visible de la web -->
+        <div class="navegació_principal"> <!-- Etiqueta conjunta per agrupar h1, p i nav -->
+            <div> <!-- Contenidor només h1 i p -->
+                <h1>Mostra dels meus projectes</h1>
+                <p>Et presento un recull de treballs de desenvolupament web amb enfocament pràctic i orientació a l'usuari.</p>
+            </div>
+            <nav> <!-- Navegació principal entre pàgines -->
+                <ul> <!-- Llistat d'enllaços al menú -->
+                    <li><a href="./act013-index.html">Índex</a></li>
+                    <li><a href="./act013-projectes.html" class="actiu">Projectes</a></li> <!-- Etiqueta conjunta per dir en quina pàgina estàs actualment -->
+                    <li><a href="./act013-contacte.html">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main> <!-- Contingut principal de la web -->
+        <section id="galeria"> <!-- Aquest id únic de projectes serveix per a la secció de galeria de projectes -->
+            <h2>Galeria de projectes</h2>
+            <nav class="subnav-projectes"> <!-- Navegació interna dins la mateixa pàgina amb etiqueta conjunta -->
+                <ul> <!-- Llistat d'enllaços al submenú -->
+                    <li><a href="#galeria">Galeria de projectes</a></li>
+                    <li><a href="#taula">Taula comparativa</a></li>
+                    <li><a href="#peca">Peça multimèdia</a></li>
+                    <li><a href="#detalls">Detalls ampliats</a></li>
+                    <li><a href="#collaboracio">Vols col·laborar?</a></li>
+                </ul>
+            </nav>
+            <div class="llistat-projectes"> <!-- Etiqueta única de projectes que agrupa tots els diferents projectes -->
+                <!-- Projecte 1 -->
+                <article class="galeria-projectes"> <!-- Etiqueta única del projecte independent en si (compartida amb css) -->
+                    <h3>Museu del cafè cremat</h3>
+                    <figure> <!-- Espai per a la imatge i descripció -->
+                        <img src="../recursos/023_museu_cremat.jpg" alt="Tassa amb restes de cafè cremat en una exposició interactiva" width="400">
+                        <figcaption><strong>Respostes brillants:</strong> pots reproduir les respostes que se t'acudeixen tres dies tard en situacions reals.</figcaption> <!-- Peu de foto -->
+                    </figure>
+                    <p>Museu interactiu dedicat a col·leccionar tasses marcades per cafès calcinats a les vuit del matí. Inclou una sala immersiva amb olor a torrat excessiu i un mur de la vergonya amb captures de vistos sense contestar.</p>
+                    <p><a href="#detall-projecte-1" class="enllac-detall"><strong>Veure el projecte</strong></a></p> <!-- Botó que t'envia a veure més detalls del projecte en un altre section-->
+                </article>
+                <!-- Projecte 2 -->
+                <article class="galeria-projectes"> <!-- Etiqueta única del projecte independent en si (compartida amb css) -->
+                    <h3>Congressos de coses que ningú ha demanat</h3>
+                    <figure> <!-- Espai per a la imatge i descripció -->
+                        <img src="../recursos/024_congressos.jpg" alt="Ponent assenyalant un gràfic sense eixos en un congrés" width="400">
+                        <figcaption><strong>Gràfics sense sentit:</strong> diapositives amb dades inventades i un comptador de mirades al mòbil per minut.</figcaption> <!-- Peu de foto -->
+                    </figure>
+                    <p>Xerrades magistrals sobre temes d'utilitat dubtosa, com ara com perdre un carregador USB en tres dimensions o l'art de dir «això ja ho revisem» amb cara de convicció.</p>
+                    <p><a href="#detall-projecte-2" class="enllac-detall"><strong>Veure el projecte</strong></a></p> <!-- Botó que t'envia a veure més detalls del projecte en un altre section -->
+                </article>
+                <!-- Projecte 3 -->
+                <article class="galeria-projectes"> <!-- Etiqueta única del projecte independent en si (compartida amb css) -->
+                    <h3>Cronòmetre oficial del microones</h3>
+                    <figure> <!-- Espai per a la imatge i descripció -->
+                        <img src="../recursos/025_cronometre.jpg" alt="Microones aturat a l'1:00 del compte enrere a les tres de la matinada" width="400">
+                        <figcaption><strong>Mode incògnit:</strong> aturar el compte enrere abans del bip per evitar despertar tothom.</figcaption> <!-- Peu de foto -->
+                    </figure>
+                    <p>Projecte d'investigació ciutadana per determinar si és moralment acceptable obrir el microones a l'1:00 a les tres de la matinada. Inclou dades en temps real i un simulador de reaccions de companys de pis.</p>
+                    <p><a href="#detall-projecte-3" class="enllac-detall"><strong>Veure el projecte</strong></a></p> <!-- Botó que t'envia a veure més detalls del projecte en un altre section -->
+                </article>
+            </div>
+        </section>
+        <section id="taula"> <!-- Aquest id únic de projectes serveix per a la secció de de taula comparativa enter projectes -->
+            <h2>Comparativa entre projectes</h2>
+            <div class="taula-embolcall"> <!-- Etiqueta per definir l'embolcall de la taula -->
+                <table>
+                    <caption>Taula comparativa dels tres projectes</caption>
+                    <thead> <!-- Capçalera de la taula -->
+                        <tr>
+                            <th scope="col">Projectes</th> <!-- scope="col" estableix el títol de la columna -->
+                            <th scope="col">Tecnologies</th>
+                            <th scope="col">Nivell d'urgència</th>
+                            <th scope="col">Estat</th>
+                        </tr>
+                    </thead>
+                    <tbody> <!-- Cos de la taula -->
+                        <tr> <!-- Projecte 1 -->
+                            <th scope="row">Museu del cafè cremat</th> <!-- scope="row" estableix el títol de la fila -->
+                            <td>HTML5, CSS3, JavaScript</td>
+                            <td>Matinal (08:00)</td>
+                            <td>Obert al públic</td>
+                        </tr>
+                        <tr> <!-- Projecte 2 -->
+                            <th scope="row">Congressos de coses que ningú ha demanat</th>
+                            <td>HTML5, Flexbox, SVG</td>
+                            <td>Baixa (sense pressa)</td>
+                            <td>En gira</td>
+                        </tr>
+                        <tr> <!-- Projecte 3 -->
+                            <th scope="row">Cronòmetre oficial del microones</th>
+                            <td>JavaScript, Web Audio API</td>
+                            <td>Crítica (03:00)</td>
+                            <td>En proves</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="peca"> <!-- Aquest id únic de projectes serveix per a la secció de l'audio triat -->
+            <h2>Peça multimèdia</h2>
+            <p>Enregistrament d'àudio ambient d'una sala del <em>Museu del cafè cremat</em> abans d'obrir portes:</p>
+            <audio controls> <!-- Reproductor d'àudio amb botons de play, pausa i volum -->
+                <source src="../recursos/028_cafe_music.mp3" type="audio/mpeg"> <!-- Ruta i format del fitxer d'àudio mp3 (mpeg és el fotmar d'àudio més compatible)-->
+                El teu navegador no pot reproduir aquest fitxer d'àudio.
+            </audio>
+        </section>
+        <section id="detalls"> <!-- Aquest id únic de projectes serveix per a la secció de detalls amplaits dels projectes -->
+            <h2>Detalls ampliats</h2>
+            <div class="llistat-detalls"> <!-- Etiqueta única de projectes que agrupa tota la informació ampliada dels diferents projectes-->
+                <article id="detall-projecte-1" class="bloc-detall"> <!-- Etiqueta única de detalls ampliats independent en si (compartida amb css) -->
+                    <h3>Museu del cafè cremat</h3>
+                    <p>Cada peça exposada conserva la marca exacta de la cafetera oblidada. Els visitants poden escoltar el relat d'aquell dilluns i provar el simulador de respostes enginyoses a destemps.</p>
+                    <p><a href="#galeria">Tornar a la galeria</a></p> <!-- Enllaç que et puja a galeria de projectes -->
+                </article>
+                <article id="detall-projecte-2" class="bloc-detall"> <!-- Etiqueta única de detalls ampliats independent en si (compartida amb css) -->
+                    <h3>Congressos de coses que ningú ha demanat</h3>
+                    <p>Cada ponència dura exactament quaranta minuts amb gràfics circulars sense percentatges. Inclou un resum executiu de dues línies que no resumeix res.</p>
+                    <p><a href="#galeria">Tornar a la galeria</a></p> <!-- Enllaç que et puja a galeria de projectes -->
+                </article>
+                <article id="detall-projecte-3" class="bloc-detall"> <!-- Etiqueta única de detalls ampliats independent en si (compartida amb css) -->
+                    <h3>Cronòmetre oficial del microones</h3>
+                    <p>Registra el temps exacte que queda al temporitzador quan algú obre la porta abans d'hora. Calcula la probabilitat de ser enxampat segons el cruixit del parquet.</p>
+                    <p><a href="#galeria">Tornar a la galeria</a></p> <!-- Enllaç que et puja a galeria de projectes -->
+                </article>
+            </div>
+        </section>
+        <aside id="collaboracio" class="caixa-collaboracio"> <!-- Bloc lateral amb id únic de projectes i etiqueta conjunta -->
+            <h2>Vols col·laborar en algun projecte?</h2>
+            <p>Tots aquests treballs estan oberts a noves idees i millores. Si tens alguna proposta o dubte tècnic, pots escriure'm directament des de la pàgina de <a href="./act013-contacte.html"><strong>Contacte</strong></a>.</p>
+        </aside>
+    </main>
+    <footer> <!-- Contingut final de la web (peu de pàgina) -->
+        <p>&copy; 2026 Sergi Soler</p>
+        <p><a href="#top">Tornar a dalt de la pàgina</a></p> <!-- Enllaç que et puja a l'inici de la pàgina -->
+    </footer>
+</body>
+</html>

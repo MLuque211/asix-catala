@@ -1,4 +1,4 @@
-# Projecte 3.2: Valoració coneixements
+# Projecte 3.2 - Valoració coneixements
 
 ## 1. Navegació pel sistema
 

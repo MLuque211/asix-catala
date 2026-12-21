@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La meva col·lecció de videojocs</title>
     <meta name="description" content="Col·lecció de videojocs" />
-    <link rel="icon" href="../Imatges/001.jpg" />
+    <link rel="icon" href="../recursos/001.jpg" />
 </head>
 <body>
     <header>
@@ -23,15 +23,15 @@
         <section id="imatges">
             <h2>Imatges de la col·lecció</h2>
             <figure>
-                <img src="../Imatges/010_expedition33.png" alt="Portada del videojoc Clair Obscur: Expedition 33">
+                <img src="../recursos/010_expedition33.png" alt="Portada del videojoc Clair Obscur: Expedition 33">
                 <figcaption>Clair Obscur: Expedition 33 (2025)</figcaption>
             </figure>
             <figure>
-                <img src="../Imatges/011_witcher3.png" alt="Portada del videojoc The Witcher 3: Wild Hunt">
+                <img src="../recursos/011_witcher3.png" alt="Portada del videojoc The Witcher 3: Wild Hunt">
                 <figcaption>The Witcher 3: Wild Hunt (2015)</figcaption>
             </figure>
             <figure>
-                <img src="../Imatges/012_KH1.png" alt="Portada del videojoc Kingdom Hearts">
+                <img src="../recursos/012_KH1.png" alt="Portada del videojoc Kingdom Hearts">
                 <figcaption>Kingdom Hearts (2002)</figcaption>
             </figure>
         </section>
@@ -54,13 +54,13 @@
             <h2>Banda sonora destacada</h2>
             <p>Escolta un fragment de la banda sonora de la col·lecció:</p>
             <audio controls>
-                <source src="../Imatges/013_Lumière.mp3" type="audio/mp3">
+                <source src="../recursos/013_Lumière.mp3" type="audio/mp3">
             </audio>
             <audio controls>
-                <source src="../Imatges/014_Hunt or Be Hunted.mp3" type="audio/mp3">
+                <source src="../recursos/014_Hunt or Be Hunted.mp3" type="audio/mp3">
             </audio>
             <audio controls>
-                <source src="../Imatges/015_KH2_passion.mp3" type="audio/mp3">
+                <source src="../recursos/015_KH2_passion.mp3" type="audio/mp3">
             </audio>
         </section>
     </main>

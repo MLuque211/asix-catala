@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ca"> <!-- Idioma seleccionat en català -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacte</title>
+    <meta name="description" content="Contactar amb un servidor">
+    <meta name="author" content="Sergi Soler"> <!-- Autor inventat -->
+    <link rel="icon" href="../recursos/001.jpg"> <!-- Imatge inicial personalitzada de la pàgina -->
+    <link rel="stylesheet" href="./act013-estils.css"> <!-- Connexió amb el css -->
+</head>
+<body id="top"> <!-- Cos de la web amb id conjunt serveix per pujar al principi de la pàgina des del botó del footer -->
+    <header> <!-- Capçalera visible de la web -->
+        <div class="navegació_principal"> <!-- Etiqueta conjunta per agrupar h1, p i nav -->
+            <div> <!-- Contenidor només h1 i p -->
+                <h1>Contactar amb un servidor</h1>
+                <p>Formulari de demostració amb validació nativa HTML5 i dades fictícies.</p>
+            </div>
+            <nav> <!-- Navegació principal entre pàgines -->
+                <ul> <!-- Llistat d'enllaços al menú -->
+                    <li><a href="./act013-index.html">Índex</a></li>
+                    <li><a href="./act013-projectes.html">Projectes</a></li>
+                    <li><a href="./act013-contacte.html" class="actiu">Contacte</a></li> <!-- Etiqueta conjunta per dir en quina pàgina estàs actualment -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main> <!-- Contingut principal de la web -->
+        <section id="formulari-contacte"> <!-- Aquest id únic de contacte serveix per a la secció del formulari -->
+            <h2>Formulari de contacte</h2>
+            <p>Omple els camps obligatoris amb dades fictícies per provar la validació nativa del navegador (actualment, per problemes tècnics, l'enviament està deshabilitat).</p>
+            <nav class="subnav-projectes"> <!-- Navegació interna dins la mateixa pàgina amb etiqueta conjunta -->
+                <ul> <!-- Llistat d'enllaços al submenú -->
+                    <li><a href="#formulari-contacte">Formulari</a></li>
+                    <li><a href="#estat-servei">Estat del servei</a></li>
+                    <li><a href="#notes-validacio">Notes de validació</a></li>
+                    <li><a href="#recordatori">Recordatori</a></li>
+                </ul>
+            </nav>
+            <form action="./formulari_contacte.php" method="POST"> <!-- Fromulari no funcional que enviaria les dades per POST a arxiu php -->
+                <fieldset> <!-- Agrupa tots els camps (següents) dins un mateix marc visual -->
+                    <legend>Dades de contacte i missatge</legend> <!-- Títol del formulari -->
+                    <!-- Nou camp al formulari pel nom-->
+                    <!-- Camp obligatori entre 2 i 60 caràcters -->
+                    <div class="camp-formulari">
+                        <label for="nom">Nom:</label>
+                        <input type="text" id="nom" name="nom" minlength="2" maxlength="60" placeholder="Ex. Sergi Soler" required>
+                    </div>
+                    <!-- Nou camp al formulari pel correu-->
+                    <!-- Camp obligatori que comprova el format del correu amb un màxim de 50 caràcters -->
+                    <div class="camp-formulari">
+                        <label for="correu">Correu electrònic:</label>
+                        <input type="email" id="correu" name="correu" maxlength="50" placeholder="sergi@exemple.cat" required>
+                    </div>
+                    <!-- Nou camp al formulari pel motiu de contacte -->
+                    <!-- Camp obligatori on només es pot triar una opció -->
+                    <div class="camp-formulari">
+                        <label for="motiu">Motiu de contacte:</label>
+                        <select id="motiu" name="motiu" required>
+                            <option value="" selected disabled>-- Triar un motiu --</option> <!-- Opció informativa deshabilitada perquè estiguin obligats a escollir un altre -->
+                            <option value="museu">Museu del cafè cremat</option>
+                            <option value="congres">Congressos de coses que ningú ha demanat</option>
+                            <option value="microones">Cronòmetre oficial del microones</option>
+                            <option value="altres">Altres consultes dubtoses</option>
+                        </select>
+                    </div>
+                    <!-- Nou camp al formulari per escriure la rao de contacte -->
+                    <!-- Camp obligatori amb dimensions específiques per escriure text (fins a 500 caràcters) -->
+                    <div class="camp-formulari">
+                        <label for="missatge">Missatge:</label>
+                        <textarea id="missatge" name="missatge" rows="5" cols="40" minlength="10" maxlength="500" placeholder="Escriu aquí el teu missatge (mínim 10 caràcters)..." required></textarea>
+                    </div>
+                    <!-- Nou camp al formulari amb casella d'acceptació -->
+                    <!-- Camp obligatori per a fer check a les condicions de contacte -->
+                    <div class="camp-checkbox">
+                        <input type="checkbox" id="condicions" name="condicions" required>
+                        <label for="condicions">Accepto les condicions (de demostració i l'absència de resposta garantida)</label>
+                    </div>
+                    <!-- Nou camp al formulari per enviar missatge-->
+                    <!-- Botó d'enviament on només funcionarà si els altres camps passen el filtre obligatori -->
+                    <div class="accions-formulari">
+                        <button type="submit" class="boto-enviar">Enviar missatge</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+        <section id="estat-servei"> <!-- Aquest id únic de contacte serveix per a la secció d'informació extra del formulari -->
+            <h2>Estat del servei</h2>
+            <p>El servidor de correu està en pausa tècnica permanent: el formulari no envia dades enlloc.</p>
+        </section>
+        <section id="notes-validacio"> <!-- Aquest id únic de contacte serveix per a la secció de demostració/proves del formulari -->
+            <h2>Com provar les validacions HTML5 del formulari</h2>
+            <ul>
+                <li>Prem <strong>Enviar missatge</strong> amb els camps buits per veure l'avís de <em><code>required</code></em>.</li>
+                <li><strong>Escriu</strong> un text sense <em>@</em> al correu per comprovar la validació de <em><code>type="email"</code></em>.</li>
+                <li><strong>Escriu</strong> menys de 2 caràcters al nom o menys de 10 al missatge per provar <em><code>minlength</code></em>.</li>
+                <li><strong>Escriu</strong> més de 60 caràcters al nom, més de 50 al correu o més de 500 al missatge per comprovar <em><code>maxlength</code></em>.</li>
+                <li>Deixa <strong>sense marcar</strong> la casella de condicions per comprovar la validació de <code>checkbox required</code>.</li>
+            </ul>
+        </section>
+        <aside id="recordatori" class="caixa-collaboracio"> <!-- Bloc lateral amb id únic de contacte i etiqueta conjunta -->
+            <h2>Recordatori ràpid</h2>
+            <p>Pots fer servir dades fictícies en totes les proves.</p>
+        </aside>
+    </main>
+    <footer> <!-- Contingut final de la web (peu de pàgina) -->
+        <p>&copy; 2026 Sergi Soler</p>
+        <p><a href="#top">Tornar a dalt de la pàgina</a></p> <!-- Enllaç que et puja a l'inici de la pàgina -->
+    </footer>
+</body>
+</html>

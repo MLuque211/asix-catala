@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ca"> <!-- Idioma seleccionat en català -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índex</title>
+    <meta name="description" content="Descripció sobre un servidor">
+    <meta name="author" content="Sergi Soler"> <!-- Autor inventat -->
+    <link rel="icon" href="../recursos/001.jpg"> <!-- Imatge inicial personalitzada de la pàgina -->
+    <link rel="stylesheet" href="./act013-estils.css"> <!-- Connexió amb el css -->
+</head>
+<body id="top"> <!-- Cos de la web amb id conjunt serveix per pujar al principi de la pàgina des del botó del footer -->
+    <header> <!-- Capçalera visible de la web -->
+        <div class="navegació_principal"> <!-- Etiqueta conjunta per agrupar h1, p i nav -->
+            <div> <!-- Contenidor només h1 i p -->
+                <h1>Índex</h1>
+                <p>Portafolis web responsive: presentació, habilitats, projectes i contacte.</p>
+            </div>
+            <nav> <!-- Navegació principal entre pàgines -->
+                <ul> <!-- Llistat d'enllaços al menú -->
+                    <li><a href="./act013-index.html" class="actiu">Índex</a></li> <!-- Etiqueta conjunta per dir en quina pàgina estàs actualment -->
+                    <li><a href="./act013-projectes.html">Projectes</a></li>
+                    <li><a href="./act013-contacte.html">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main> <!-- Contingut principal de la web -->
+        <section id="presentacio"> <!-- Aquest id únic d'índex serveix per a la secció de la presentació -->
+            <h2>Presentació d'un servidor</h2>
+            <nav class="subnav-projectes"> <!-- Navegació interna dins la mateixa pàgina amb etiqueta conjunta -->
+                <ul> <!-- Llistat d'enllaços al submenú -->
+                    <li><a href="#presentacio">Presentació</a></li>
+                    <li><a href="#habilitats">Especialitat</a></li>
+                    <li><a href="#autor">Interessos</a></li>
+                </ul>
+            </nav>
+            <figure class="imatge-portada"> <!-- Contenidor amb etiqueta única d'índex per posar una foto amb la seva descripció -->
+                <img src="../recursos/022_presentacio.jpg" alt="Imatge per a la presentació d'en Sergi Soler" width="400">
+                <figcaption>Estudiant d'ASIX i disseny web en formació contínua.</figcaption> <!-- Peu de foto -->
+            </figure>
+            <p>Em dic Sergi i des de principis de setembre estic estudiant ASIX per millorar el desenvolupament intel·lectual sobre les diferents matèries que la conformen.</p><br> <!-- Descripció personal -->
+            <p>Els arxius que s'han fet servir per aquesta activitat es poden descarregar en els següents enllaços:</p> <!-- Descripció per a les descàrregues -->
+            <ul class="llista-agrupada"> <!-- Descàrregues funcionals amb etiqueta única d'índex -->
+                <li><a href="../recursos/026_enunciat_projecte_RA1_RA2.pdf" download="Enunciat_Projecte_RA1_RA2.pdf">Descàrrega del projecte (PDF)</a></li> <!-- Enunciat del projecte -->
+                <li><a href="../recursos/027_guia_interactiva_projecte.html" download="Guia_interactiva_projecte.html">Descàrrega de la guia (HTML)</a></li> <!-- Guia interactiva del projecte -->
+            </ul>
+        </section>
+        <section id="habilitats"> <!-- Aquest id únic d'índex serveix per a la secció de les habilitats -->
+            <h2>Les meves habilitats</h2>
+            <ul class="llista-agrupada"> <!-- Llistat d'habilitats amb etiqueta única d'índex -->
+                <li>Nivell: <strong>principiant</strong> en llenguatge <em>HTML</em> en "Llenguatge de marques".</li>
+                <li>Nivell: <strong>intermedi</strong> en llenguatge <em>Python</em> en "Code in Place".</li>
+                <li>Nivell: <strong>principiant</strong> en llenguatge <em>SQL</em> en "Base de Dades".</li>
+                <li>Nivell: <strong>avançat</strong> en llenguatge natural d'<em>anglès</em> amb el títol "First".</li>
+            </ul>
+        </section>
+        <aside id="autor" class="caixa-collaboracio"> <!-- Bloc lateral amb id únic d'índex i etiqueta conjunta -->
+            <h2>Autor</h2> <!-- Informació de contacte i xarxes amb l'autor fictici -->
+            <p>Estudiant i futur especialista en <strong>ciberseguretat</strong>.</p>
+            <h3>Contacte:</h3>
+            <ul class="llista-agrupada"> <!-- Llistat de contacte amb etiqueta única d'índex -->
+                <li><strong>Ubicació:</strong> Barcelona</li>
+                <li><strong>Especialitat en curs:</strong> ASIX, perfil ciberseguretat</li>
+                <li><strong>Correu:</strong> <a href="mailto:sergi.soler@exemple.cat">sergi.soler@exemple.cat</a></li>
+            </ul>
+            <h3>Troba'm a:</h3>
+            <!-- target="_blank": obra l'enllaç en una pestanya nova -->
+            <!-- Protecció "noopener": sense accés a la pestanya anterior -->
+            <!-- Protecció "noreferrer": sense origen de la pestanya anterior-->
+            <ul class="llista-agrupada"> <!-- Llistat funcional de webs externes amb etiqueta única d'índex -->
+                <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="../Act001/act001-resolucio.html" target="_blank">Més informació personal</a></li>
+            </ul>
+        </aside>
+    </main>
+    <footer> <!-- Contingut final de la web (peu de pàgina) -->
+        <p>&copy; 2026 Sergi Soler</p>
+        <p><a href="#top">Tornar a dalt de la pàgina</a></p> <!-- Enllaç que et puja a l'inici de la pàgina -->
+    </footer>
+</body>
+</html>
