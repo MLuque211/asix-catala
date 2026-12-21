@@ -12,7 +12,7 @@ La informació s'ha bassat principalment del Github de [xavig-icv](https://githu
 | :---: | :--- |
 | [ra1-html.md](./uf1/apunts/ra1-html.md) | Característiques del llenguatge html, estructura, sintaxi i àmbits d'aplicació. |
 | [ra2-css.md](./uf1/apunts/ra2-css.md) | Utilització del llenguatges css en entorns web. |
-| [ra3-javascript.md]()(pendent) | Manipulació de documents web mitjançant el DOM i llenguatges de guions (JavaScript). |
+| [ra3-javascript.md](./uf1/apunts/ra3-javascript.md) | Manipulació de documents web mitjançant el DOM i llenguatges de guions (JavaScript). |
 | [ra4-xml-json.md]()(pendent) | Definició d'esquemes i vocabularis per a la validació de documents (DTD, XML Schema, JSON Schema). |
 | [ra5-erp-gestió.md]()(pendent) | Conversió, consulta i adaptació de documents per a l'intercanvi d'informació. |
 | [ra6-emmagatzematge-informacio.md]()(pendent) | Emmagatzematge d'informació en formats nadius, sistemes de gestió documental i consultes. |
