@@ -1,27 +1,27 @@
-# Guia Mestra i Cheat Sheet de CSS3
-Aquest document unifica i sintetitza tots els fonaments de CSS3: des dels selectors i el model de caixa fins a les animacions, Flexbox i el disseny *responsive* amb *Media Queries*.
+# Guia de CSS3
+
+Aquest document unifica i sintetitza tots els fonaments de CSS3: des dels selectors i el model de caixa fins a les animacions, Flexbox i el disseny *responsive* amb *media queries*.
 
 ## Índex de continguts
 
-1. [Sintaxi, Enllaçat i Selectors Bàsics](#1-sintaxi-enllaçat-i-selectors-bàsics)
-2. [Selectors Avançats i Combinadors](#2-selectors-avançats-i-combinadors)
-3. [Esquema Visual: El Model de Caixa (Box Model)](#3-esquema-visual-el-model-de-caixa-box-model)
-4. [Tipografia, Colors, Dimensions i Vores](#4-tipografia-colors-dimensions-i-vores)
-5. [Fons (Backgrounds), Llistes i Taules](#5-fons-backgrounds-llistes-i-taules)
-6. [Estils Moderns, Transicions i Animacions](#6-estils-moderns-transicions-i-animacions)
-7. [Pseudoclasses i Pseudoelements](#7-pseudoclasses-i-pseudoelements)
-8. [Disposició i Posicionament (Display, Position, Z-index)](#8-disposició-i-posicionament-display-position-z-index)
-9. [Disseny Flexible amb Flexbox](#9-disseny-flexible-amb-flexbox)
-10. [Web Responsive: Media Queries i Grid de 12 Columnes](#10-web-responsive-media-queries-i-grid-de-12-columnes)
-11. [Patrons i Receptes Habituals (Cheat Sheet)](#11-patrons-i-receptes-habituals-cheat-sheet)
+ 1. [Sintaxi, enllaçat i selectors bàsics](#1-sintaxi-enlla%C3%A7at-i-selectors-b%C3%A0sics)
+ 2. [Selectors avançats i combinadors](#2-selectors-avan%C3%A7ats-i-combinadors)
+ 3. [Esquema visual: el model de caixa (box model)](#3-esquema-visual-el-model-de-caixa-box-model)
+ 4. [Tipografia, colors, dimensions i vores](#4-tipografia-colors-dimensions-i-vores)
+ 5. [Fons (backgrounds), llistes i taules](#5-fons-backgrounds-llistes-i-taules)
+ 6. [Estils moderns, transicions i animacions](#6-estils-moderns-transicions-i-animacions)
+ 7. [Pseudoclasses i pseudoelements](#7-pseudoclasses-i-pseudoelements)
+ 8. [Disposició i posicionament (display, position, z-index)](#8-disposici%C3%B3-i-posicionament-display-position-z-index)
+ 9. [Disseny flexible amb Flexbox](#9-disseny-flexible-amb-flexbox)
+10. [Web responsive: media queries i grid de 12 columnes](#10-web-responsive-media-queries-i-grid-de-12-columnes)
+11. [Patrons i receptes habituals (cheat sheet)](#11-patrons-i-receptes-habituals-cheat-sheet)
 
----
-
-## 1. Sintaxi, Enllaçat i Selectors Bàsics
+## 1. Sintaxi, enllaçat i selectors bàsics
 
 El **CSS** (*Cascading Style Sheets*) aplica l'aspecte visual i el disseny als elements d'un document HTML.
 
 ### Estructura d'una regla i enllaçat amb HTML
+
 Es guarda en un fitxer `.css` i s'enllaça dins el `<head>` amb `<link rel="stylesheet" href="./css/index.css">`.
 
 ```css
@@ -31,7 +31,7 @@ selector {
 }
 ```
 
-### Taula de Selectors Bàsics
+### Taula de selectors bàsics
 
 | Tipus | Sintaxi | Exemple | Funció principal |
 | :--- | :--- | :--- | :--- |
@@ -41,9 +41,11 @@ selector {
 | **Identificador** | `#nom` | `#menu { background: #999; }` | Selecciona **un únic element** amb `id="menu"` (no repetir per pàgina). |
 | **Classe** | `.nom` | `.contenidor { color: white; }` | Selecciona **tots els elements** amb `class="contenidor"` (reutilitzable). |
 
----
+### Activitat 010
 
-## 2. Selectors Avançats i Combinadors
+En aquesta activitat podreu practicar els selectors bàsics de CSS (d'etiqueta, múltiples, de classe i d'identificador) i les propietats fonamentals de tipografia i color. Consulta l'enunciat al [README](../practiques/README.md#activitat-10-la-meva-primera-lluita-contra-selectors-css) de les pràctiques.
+
+## 2. Selectors avançats i combinadors
 
 Permeten seleccionar elements segons la seva jerarquia o atributs sense omplir l'HTML de classes innecessàries.
 
@@ -55,14 +57,13 @@ Permeten seleccionar elements segons la seva jerarquia o atributs sense omplir l
 | **Germà general** | `A ~ B` | `h2 ~ span` | **Tots** els `B` situats després d'`A` dins el mateix contenidor pare. |
 | **Atribut** | `el[attr]` | `a[href]` | Elements que tenen declarat l'atribut indicat. |
 
-### Operadors en Selectors d'Atribut
-* **`[attr="valor"]`**: Valor exacte (ex: `a[class="jugadorEspecial"]`).
-* **`[attr^="valor"]`**: El valor **comença** per la cadena indicada (ex: `[class^="col-"]`).
-* **`[attr~="valor"]`**: Conté la **paraula exacta** separada per espais (ex: `div[class~="alerta"]`).
+### Operadors en selectors d'atribut
 
----
+* **`[attr="valor"]`**: valor exacte (ex.: `a[class="jugadorEspecial"]`).
+* **`[attr^="valor"]`**: el valor **comença** per la cadena indicada (ex.: `[class^="col-"]`).
+* **`[attr~="valor"]`**: conté la **paraula exacta** separada per espais (ex.: `div[class~="alerta"]`).
 
-## 3. Esquema Visual: El Model de Caixa (Box Model)
+## 3. Esquema visual: el model de caixa (box model)
 
 En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 
@@ -81,13 +82,11 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 +-------------------------------------------------------------------+
 ```
 
-> **Regla d'or (`box-sizing: border-box`):** Per defecte (`content-box`), el `padding` i el `border` se sumen al `width` i fan créixer la caixa. Amb `box-sizing: border-box;`, tant la vora com el marge intern s'inclouen dins de l'amplada definida.
+> **Regla d'or (`box-sizing: border-box`):** per defecte (`content-box`), el `padding` i el `border` se sumen al `width` i fan créixer la caixa. Amb `box-sizing: border-box;`, tant la vora com el marge intern s'inclouen dins de l'amplada definida.
 
----
+## 4. Tipografia, colors, dimensions i vores
 
-## 4. Tipografia, Colors, Dimensions i Vores
-
-### Propietats de Text i Tipografia
+### Propietats de text i tipografia
 
 | Propietat | Funció | Valors habituals |
 | :--- | :--- | :--- |
@@ -103,7 +102,7 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 | `line-height` | Interliniat vertical. | `1.2`, `1.6` *(recomanat per lectura)* |
 | `letter-spacing` | Espai entre lletres. | `normal`, `-1px`, `2px` |
 
-### Dimensions, Marges i Vores
+### Dimensions, marges i vores
 
 | Propietat | Funció | Valors i dreceres habituals |
 | :--- | :--- | :--- |
@@ -114,11 +113,13 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 | `border` | Vora abreujada (`gruix estil color`). | `solid 2px steelblue`, `dashed 2px #333`, `dotted 3px red` |
 | `border-radius` | Arrodoneix cantonades. | `6px`, `1rem`, `50%` *(cercle perfecte)* |
 
----
+### Activitat 011
 
-## 5. Fons (Backgrounds), Llistes i Taules
+En aquesta activitat podreu dominar el model de caixa i l'espaiament controlat amb `margin`, `padding` i vores per construir un *layout* realista de targetes de projectes. Consulta l'enunciat al [README](../practiques/README.md#activitat-11-el-meu-primer-portfolio-com-a-novell-model-de-caixa) de les pràctiques.
 
-### Propietats de Fons (`background`)
+## 5. Fons (backgrounds), llistes i taules
+
+### Propietats de fons (`background`)
 
 | Propietat | Funció | Valors clau |
 | :--- | :--- | :--- |
@@ -130,7 +131,7 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 | `background-attachment` | Comportament amb *scroll*. | `scroll` *(es mou)*, `fixed` *(fix a pantalla / efecte parallax)* |
 
 ```css
-/* Exemple: Fons amb degradat fosc per llegir text blanc a sobre */
+/* Exemple: fons amb degradat fosc per llegir text blanc a sobre */
 .hero-banner {
   background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url('./../img/banner.jpg');
@@ -140,16 +141,15 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 }
 ```
 
-### Llistes i Taules
+### Llistes i taules
+
 * **Llistes:** `list-style: none;` (elimina vinyetes en menús), `list-style-type: circle | square | decimal-leading-zero;`, `list-style-position: inside | outside;`, `list-style-image: url('...');`.
 * **Taules:**
   * `border-collapse: collapse;` (fusiona vores adjacents en una sola línia neta) vs `separate` + `border-spacing: 0.5rem;`.
   * `table-layout: fixed;` (reparteix l'amplada de les columnes equitativament).
   * `empty-cells: hide;` (amaga cel·les buides en mode `separate`).
 
----
-
-## 6. Estils Moderns, Transicions i Animacions
+## 6. Estils moderns, transicions i animacions
 
 | Propietat | Funció | Exemple pràctic |
 | :--- | :--- | :--- |
@@ -161,11 +161,11 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 | `object-fit` | Ajusta imatges/vídeos sense deformar-los. | `object-fit: cover;` |
 | `clip-path` | Retalla l'element amb formes geomètriques. | `circle(35%)`, `polygon(0 0, 100% 0, 50% 100%)` |
 | `transform` | Mou, gira, escala o inclina l'element. | `translateY(-5px) scale(1.05) rotate(5deg)` |
-| `transition` | Suavitza el canvi entre estats (ex: `:hover`). | `transition: all 0.4s ease;` |
+| `transition` | Suavitza el canvi entre estats (ex.: `:hover`). | `transition: all 0.4s ease;` |
 | `animation` | Executa seqüències definides amb `@keyframes`. | `animation: pulse 2s infinite;` |
 
 ```css
-/* Transició suau + Animació en bucle */
+/* Transició suau + animació en bucle */
 .boto {
   transition: all 0.3s ease;
 }
@@ -179,33 +179,32 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 }
 ```
 
----
+## 7. Pseudoclasses i pseudoelements
 
-## 7. Pseudoclasses i Pseudoelements
+### Pseudoclasses (`:` — estats i posició)
 
-### Pseudoclasses (`:` — Estats i Posició)
 * **Interacció:** `:hover` (cursor a sobre), `:active` (en fer clic), `:visited` (enllaç ja visitat).
 * **Formularis:** `:focus` (camp actiu), `:required` (obligatori), `:checked` (marcat), `:disabled` (desactivat).
 * **Posició al DOM:**
-  * `:first-child` / `:last-child`: Primer o últim fill dins el pare.
-  * `:nth-child(2n)` / `:nth-child(2n+1)`: Fills parells (*even*) o senars (*odd*) comptant tots els germans.
-  * `:nth-of-type(n)`: Compta només els germans del mateix tipus d'etiqueta.
-  * `:not(selector)`: Exclou els elements que coincideixin amb el selector (ex: `p:not(:last-child)`).
+  * `:first-child` / `:last-child`: primer o últim fill dins el pare.
+  * `:nth-child(2n)` / `:nth-child(2n+1)`: fills parells (*even*) o senars (*odd*) comptant tots els germans.
+  * `:nth-of-type(n)`: compta només els germans del mateix tipus d'etiqueta.
+  * `:not(selector)`: exclou els elements que coincideixin amb el selector (ex.: `p:not(:last-child)`).
 
-### Pseudoelements (`::` — Parts i Contingut Virtual)
-* **`::before` / `::after`**: Injecten contingut decoratiu abans o després de l'element. **Sempre necessiten `content: "...";`**.
-* **`::selection`**: Estilitza el text subratllat amb el ratolí (`background-color` i `color`).
-* **`::placeholder`**: Estilitza el text guia dins d'un `<input>` o `<textarea>`.
+### Pseudoelements (`::` — parts i contingut virtual)
 
----
+* **`::before` / `::after`**: injecten contingut decoratiu abans o després de l'element. **Sempre necessiten `content: "...";`**.
+* **`::selection`**: estilitza el text subratllat amb el ratolí (`background-color` i `color`).
+* **`::placeholder`**: estilitza el text guia dins d'un `<input>` o `<textarea>`.
 
-## 8. Disposició i Posicionament (Display, Position, Z-index)
+## 8. Disposició i posicionament (display, position, z-index)
 
 ### Tipus de `display`
-* **`block`**: Ocupa el `100%` d'amplada, fa salt de línia i admet `width`/`height` (`<div>`, `<p>`, `<section>`).
-* **`inline`**: Ocupa només el seu contingut, es posa de costat i **ignora** `width`/`height` (`<span>`, `<a>`, `<strong>`).
-* **`inline-block`**: Es posa de costat (com *inline*), però **accepta** `width`, `height` i marges verticals (`<img>`, `<button>`).
-* **`none`**: Oculta l'element i allibera el seu espai.
+
+* **`block`**: ocupa el `100%` d'amplada, fa salt de línia i admet `width`/`height` (`<div>`, `<p>`, `<section>`).
+* **`inline`**: ocupa només el seu contingut, es posa de costat i **ignora** `width`/`height` (`<span>`, `<a>`, `<strong>`).
+* **`inline-block`**: es posa de costat (com *inline*), però **accepta** `width`, `height` i marges verticals (`<img>`, `<button>`).
+* **`none`**: oculta l'element i allibera el seu espai.
 
 ### Tipus de `position` i `z-index`
 
@@ -217,73 +216,76 @@ En CSS, cada element HTML és una caixa formada per quatre capes concèntriques:
 | **`fixed`** | **Sí** | Respecte a la **finestra del navegador** (*viewport*). | Menús fixos superiors, xats flotants. |
 | **`sticky`** | No (fins al límit) | Es comporta com `relative` i es fixa com `fixed` en arribar a `top: 0`. | Barres de navegació enganxoses. |
 
-> **`z-index`**: Determina quina capa queda al davant quan dos elements posicionats se superposen (un valor més alt es mostra per sobre).
+> **`z-index`**: determina quina capa queda al davant quan dos elements posicionats se superposen (un valor més alt es mostra per sobre).
 
----
-
-## 9. Disseny Flexible amb Flexbox
+## 9. Disseny flexible amb Flexbox
 
 **Flexbox** (`display: flex`) organitza els elements fills al llarg de dos eixos perpendiculars:
 
 ```
-  Eix Principal (justify-content)  ---> [ row ]
+  Eix principal (justify-content)  ---> [ row ]
   +-------------------------------------------------------+
-  |  +--------+   +--------+   +--------+                 |  | Eix Secundari
+  |  +--------+   +--------+   +--------+                 |  | Eix secundari
   |  | Item 1 |   | Item 2 |   | Item 3 |                 |  | (align-items)
   |  +--------+   +--------+   +--------+                 |  v
   +-------------------------------------------------------+
 ```
 
-### Propietats del Contenidor Pare
+### Propietats del contenidor pare
+
 * **`flex-direction`**: `row` (horitzontal, per defecte), `column` (vertical), `row-reverse`, `column-reverse`.
-* **`justify-content`** *(Eix principal)*: `flex-start`, `flex-end`, `center`, `space-between` (extrems enganxats), `space-around`, `space-evenly` (espais idèntics).
-* **`align-items`** *(Eix secundari)*: `stretch` (estira l'alçada), `flex-start`, `flex-end`, `center`, `baseline`.
+* **`justify-content`** *(eix principal)*: `flex-start`, `flex-end`, `center`, `space-between` (extrems enganxats), `space-around`, `space-evenly` (espais idèntics).
+* **`align-items`** *(eix secundari)*: `stretch` (estira l'alçada), `flex-start`, `flex-end`, `center`, `baseline`.
 * **`flex-wrap`**: `nowrap` (tot en una fila) | `wrap` (salta a la línia següent si no hi cap).
-* **`align-content`**: Distribueix espai entre **múltiples files** quan hi ha `flex-wrap: wrap`.
-* **`gap`**: Espaiat net entre files i columnes (ex: `gap: 1rem;`).
+* **`align-content`**: distribueix espai entre **múltiples files** quan hi ha `flex-wrap: wrap`.
+* **`gap`**: espaiat net entre files i columnes (ex.: `gap: 1rem;`).
 
-### Propietats dels Elements Fills (*Flex Items*)
-* **`flex-grow`**: Capacitat de créixer si sobra espai (`0` per defecte, `1` creix).
-* **`flex-shrink`**: Capacitat d'encongir-se si falta espai (`1` per defecte, `0` no s'encongeix mai).
-* **`flex-basis`**: Mida inicial abans de repartir l'espai (`auto`, `150px`, `30%`).
-* **`flex` (Drecera)**:
-  * `flex: 1;` → Tots els fills ocupen exactament la mateixa proporció.
-  * `flex: 1 0 150px;` → Mínim `150px` sense encongir-se i creix per omplir la fila.
-* **`align-self`**: Sobreescriu `align-items` només per a un fill concret.
-* **`order`**: Canvia l'ordre visual (`-1`, `0`, `1`...) sense tocar l'HTML.
+### Propietats dels elements fills (*flex items*)
 
----
+* **`flex-grow`**: capacitat de créixer si sobra espai (`0` per defecte, `1` creix).
+* **`flex-shrink`**: capacitat d'encongir-se si falta espai (`1` per defecte, `0` no s'encongeix mai).
+* **`flex-basis`**: mida inicial abans de repartir l'espai (`auto`, `150px`, `30%`).
+* **`flex` (drecera)**:
+  * `flex: 1;` → tots els fills ocupen exactament la mateixa proporció.
+  * `flex: 1 0 150px;` → mínim `150px` sense encongir-se i creix per omplir la fila.
+* **`align-self`**: sobreescriu `align-items` només per a un fill concret.
+* **`order`**: canvia l'ordre visual (`-1`, `0`, `1`...) sense tocar l'HTML.
 
-## 10. Web Responsive: Media Queries i Grid de 12 Columnes
+## 10. Web responsive: media queries i grid de 12 columnes
 
-L'enfocament **Mobile First** consisteix a escriure primer els estils per a mòbil i afegir punts de ruptura (`@media (min-width: ...)`) a mesura que la pantalla creix.
+L'enfocament **mobile first** consisteix a escriure primer els estils per a mòbil i afegir punts de ruptura (`@media (min-width: ...)`) a mesura que la pantalla creix.
 
-### Breakpoints Estàndard
+### Breakpoints estàndard
 
-| Classe | Dispositiu | Media Query |
+| Classe | Dispositiu | Media query |
 | :--- | :--- | :--- |
-| `.col-*` | Mòbil vertical (Extra Small) | Per defecte (`< 576px`) |
-| `.col-sm-*` | Mòbil horitzontal / Tauleta petita | `@media (min-width: 576px)` |
-| `.col-md-*` | Tauleta (Medium) | `@media (min-width: 768px)` |
-| `.col-lg-*` | Portàtil / Escriptori (Large) | `@media (min-width: 992px)` |
-| `.col-xl-*` | Monitor gran (Extra Large) | `@media (min-width: 1200px)` |
+| `.col-*` | Mòbil vertical (*extra small*) | Per defecte (`< 576px`) |
+| `.col-sm-*` | Mòbil horitzontal / tauleta petita | `@media (min-width: 576px)` |
+| `.col-md-*` | Tauleta (*medium*) | `@media (min-width: 768px)` |
+| `.col-lg-*` | Portàtil / escriptori (*large*) | `@media (min-width: 992px)` |
+| `.col-xl-*` | Monitor gran (*extra large*) | `@media (min-width: 1200px)` |
 
-### Funcionament del Grid de 12 Columnes
+### Funcionament del grid de 12 columnes
+
 Un contenidor `.row` (`display: flex; flex-wrap: wrap;`) es divideix en **12 parts** (`100%`):
+
 * `col-12` = `100%` (1 bloc per fila)
 * `col-6` = `50%` (2 blocs per fila)
 * `col-4` = `33.33%` (3 blocs per fila)
 * `col-3` = `25%` (4 blocs per fila)
 
-> **Consell d'espaiat:** Per separar columnes en un Grid percentual, utilitza `padding` intern (ex: `.pad-2 { padding: 0.5rem; }`) amb `box-sizing: border-box;` en lloc de `margin` lateral, perquè la suma dels percentatges no superi el `100%`.
+> **Consell d'espaiat:** per separar columnes en un grid percentual, utilitza `padding` intern (ex.: `.pad-2 { padding: 0.5rem; }`) amb `box-sizing: border-box;` en lloc de `margin` lateral, perquè la suma dels percentatges no superi el `100%`.
 
----
+### Activitat 012
 
-## 11. Patrons i Receptes Habituals (Cheat Sheet)
+En aquesta activitat podreu maquetar una graella de targetes adaptable combinant Flexbox (`display: flex`, `flex-wrap` i `gap`) amb *media queries* per a diferents mides de pantalla. Consulta l'enunciat al [README](../practiques/README.md#activitat-12-flexbox-i-media-queries) de les pràctiques.
+
+## 11. Patrons i receptes habituals (cheat sheet)
 
 Fragments llestos per copiar i fer servir a qualsevol projecte:
 
-### Patró 1: Reset Global Recomanat
+### Patró 1: reset global recomanat
+
 ```css
 * {
   margin: 0;
@@ -292,7 +294,8 @@ Fragments llestos per copiar i fer servir a qualsevol projecte:
 }
 ```
 
-### Patró 2: Centrat Perfecte (Horitzontal i Vertical)
+### Patró 2: centrat perfecte (horitzontal i vertical)
+
 ```css
 .centrat-total {
   display: flex;
@@ -302,7 +305,8 @@ Fragments llestos per copiar i fer servir a qualsevol projecte:
 }
 ```
 
-### Patró 3: Barra de Navegació (Navbar)
+### Patró 3: barra de navegació (navbar)
+
 ```css
 .navbar {
   display: flex;
@@ -319,7 +323,8 @@ Fragments llestos per copiar i fer servir a qualsevol projecte:
 }
 ```
 
-### Patró 4: Galeria Responsive Automàtica (sense Media Queries)
+### Patró 4: galeria responsive automàtica (sense media queries)
+
 ```css
 .galeria {
   display: flex;
@@ -332,7 +337,8 @@ Fragments llestos per copiar i fer servir a qualsevol projecte:
 }
 ```
 
-### Patró 5: Targeta amb Etiqueta Flotant (`relative` + `absolute` + `::before`)
+### Patró 5: targeta amb etiqueta flotant (`relative` + `absolute` + `::before`)
+
 ```css
 .targeta {
   position: relative;
@@ -355,18 +361,11 @@ Fragments llestos per copiar i fer servir a qualsevol projecte:
 }
 ```
 
-
-
-
-
-
-
-
-
-
-
 ### Pràctica i laboratori
-* [Laboratori CSS](./ruta/del/fitxer.ext) — Fitxer pràctic per experimentar amb estils i maquetació.
+
+* [Laboratori CSS]()(pendent) — Fitxer pràctic per experimentar amb estils i maquetació.
 * [Flexbox Froggy](https://flexboxfroggy.com/) — Joc interactiu per practicar el posicionament amb CSS Flexbox.
 
+### Activitat 013
 
+En aquesta activitat podreu desenvolupar una petita web multipàgina (inici, projectes i contacte) connectant diversos documents HTML a un únic full d'estils CSS compartit. Consulta l'enunciat al [README](../practiques/README.md#activitat-13-web-multip%C3%A0gina) de les pràctiques.

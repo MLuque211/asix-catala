@@ -234,19 +234,135 @@ Crea una enquesta èpica fent ús d’un formulari HTML. L’enquesta ha d’inc
 - **Act009 en html:** [act009-resolucio.html](./Act009/act009-resolucio.html)
 
 
-## Bloc 5: Disseny responsive i CSS3 (projecte integrador)
+## Bloc 5: Selectors i Estils CSS
 
-### Activitat 10: "Portafolis Web Responsive"
+### Activitat 10: "La meva primera lluita contra selectors CSS"
+
+Aplica estils CSS a una pàgina HTML5 existent **sense modificar el document HTML**, treballant exclusivament amb selectors bàsics, múltiples, de classe, d'ID i especificitat.
+
+#### Requisits de l'activitat
+
+* **Restricció principal:** No es pot editar `index.html`; tots els canvis van a `main.css`.
+* **Selectors d'etiqueta (generals):**
+  * `html`: `font-size: 16px`.
+  * `body`: `background-color: #eeeeee`, `color: #333333`, `font-family: Arial, sans-serif`, `line-height: 1.6`.
+  * `section`: `background-color: bisque`.
+* **Selectors múltiples:**
+  * `h1, h2, h3`: `font-family: Georgia, serif`, `color: #1a5490`, `letter-spacing: 1px`, `background-color: #e1ada7`.
+  * `header, nav, aside, footer`: `background-color: rgba(238, 202, 183, 0.4)`.
+* **Selectors d'etiqueta (més específics):**
+  * `h1`: `font-size: 2.5rem`, `text-transform: uppercase`, `text-align: center`.
+  * `h2`: `font-size: 2rem`, `font-weight: bold`.
+  * `h3`: `font-size: 1.5rem`, `font-style: italic`.
+  * `p`: `word-spacing: 2px`, `text-align: justify`.
+  * `a`: `background-color: #eeeeee`, `color: #3498db`, `text-decoration: none`, `font-weight: bold`.
+* **Selectors de classe:**
+  * `.important`: `color: #c0392b`, `font-weight: bold`, `text-decoration: underline`.
+  * `.destacat` *(revisar nom a l'HTML, on apareix `class="destacada"`)*: `font-size: 1.5rem`, `text-align: center`.
+* **Selectors d'ID:**
+  * `#principal`: `color: #27ae60`, `font-size: 1.3rem`, `font-weight: bold`, `text-transform: capitalize`.
+  * `#contacte`: `font-size: 0.9rem`, `font-style: italic`, `color: #7f8c8d`.
+
+#### Observacions
+Fes l'activitat abans de mirar el resultat. A la captura de referència es pot veure l'estat visual esperat per validar el resultat final.
+
+* **Act010 en html:** [index.html](./Act010/index.html)
+* **Act010 en css:** [main.css](./Act010/main.css)
+* **Resultat esperat:** [032_selectors_css_resultat](./recursos/032_selectors_css_resultat.png)
+
+**Resolucions:** Veure les resolucions després de practicar-ho pel teu compte.
+
+- **Act010 en css:** [act010-resolucio.css](./Act010/act010-resolucio.css)
+
+
+### Activitat 11: "El meu primer portfolio com a novell" (Model de Caixa)
+
+Aplica estils CSS a un portfolio bàsic **sense modificar el document HTML**, treballant el model de caixa (`margin`, `padding`, `border`, `border-radius`, `box-sizing`) i la paleta de colors del projecte.
+
+#### Requisits de l'activitat
+
+* **Restricció principal:** No es pot editar l'HTML; tots els canvis van al fitxer CSS.
+* **Paleta de colors:**
+  * Blanc (`#ffffff`): fons general i targetes.
+  * Gris molt clar (`#f5f5f5`): fons del `body`.
+  * Gris suau (`#e0e0e0`): vores i ombres suaus.
+  * Blau clar (`#3498db`): color principal d'accent (botons, línies).
+  * Blau fosc (`#2c3e50`): capçalera, títols principals i peu de pàgina.
+  * Blau mitjà (`#2980b9`): vora del botó principal.
+  * Gris fosc text (`#333333`): text general.
+  * Gris blavós fosc (`#34495e`): vora superior del `footer`.
+  * Gris clar de text (`#ecf0f1`): text del peu de pàgina.
+* **Mides de text:**
+  * Text base: `1rem` (16px).
+  * Text normal: `1.1rem`.
+  * Subtítols (`h3`): `1.5rem`.
+  * Títols de secció (`h2`): `2rem`.
+  * Títol principal (`h1`): `2.5rem`.
+  * Botó: `1rem` - `1.1rem`.
+* **Espaiat i vores:**
+  * Padding petit: `0.5rem` | normal: `1rem` - `1.5rem` | gran: `2rem`.
+  * Margin entre targetes: `1.5rem` | entre seccions: `3rem` | petit (separació interna): `0.5rem` - `1rem`.
+  * `border-radius`: `6px` - `12px` (targetes: `1rem`).
+  * Amplada de vora: `2px` (`solid`).
+
+#### Observacions
+
+Fes l'activitat abans de mirar el resultat. A la captura de referència es pot veure l'estat visual esperat per validar el resultat final.
+
+* **Act011 en html:** [index.html](./Act011/index.html)
+* **Act011 en css:** [main.css](./Act011/main.css)
+* **Resultat esperat:** [033_model_de_caixa_resultat](./recursos/033_model_de_caixa_resultat.png)
+
+**Resolucions:** Veure les resolucions després de practicar-ho pel teu compte.
+
+- **Act011 en css:** [act011-resolucio.css](./Act011/act011-resolucio.css)
+
+
+### Activitat 12: "Flexbox i Media Queries"
+
+Adapta una mateixa pàgina web a ordinador, tauleta i mòbil modificant exclusivament els apartats `TODO` (1–10) del fitxer `style.css`, sense tocar l'HTML ni els estils visuals ja preparats.
+
+#### Requisits de l'activitat
+
+* **Restricció principal:** No es pot modificar `index.html`; tots els canvis van a `style.css`.
+* **Ordinador (> 900 px):**
+  * Contenidor `.targetes` amb Flexbox en fila (`display: flex`, `flex-direction: row`), `gap: 20px` i `flex-wrap: wrap`.
+  * Targetes `.targeta` repartides en 3 columnes iguals (`flex: 1 1 calc((100% - 40px) / 3)`).
+* **Tauleta (601–900 px, `@media (max-width: 900px)`):**
+  * Targetes ajustades a 2 columnes per fila (`flex: 1 1 calc((100% - 20px) / 2)`), fent que la tercera passi a sota.
+* **Mòbil (≤ 600 px, `@media (max-width: 600px)`):**
+  * Distribució vertical (`flex-direction: column`) i targetes ocupant l'amplada disponible (`flex: 1 1 100%`, `width: 100%`).
+* **Comprovacions recomanades (F12):** Validar les amplades de `1100 px`, `800 px` i `390 px` sense desplaçament horitzontal.
+
+#### Observacions
+
+Fes l'activitat abans de mirar el resultat i comprova que el comportament responsiu coincideix amb les vistes de referència.
+
+* **Act012 en html:** [index.html](./Act012/index.html)
+* **Act012 en css:** [style.css](./Act012/style.css)
+* **Resultat esperat:** [034_vistes_resultat.pdf](./recursos/034_vistes_resultat.pdf)
+
+**Resolucions:** Veure les resolucions després de practicar-ho pel teu compte.
+
+- **Act012 en css:** [act012-resolucio.css](./Act012/act012-resolucio.css)
+
+
+## Bloc 6: Disseny responsive i CSS3 (projecte integrador)
+
+### Activitat 13: "Portafolis Web Responsive"
 Crea un lloc web multipàgina amb HTML5 semàntic i CSS3 responsive (`mobile-first`, variables CSS, Flexbox, media queries i validació nativa de formularis):
 
-* **3 pàgines enllaçades:** `act010-index.html` (presentació, habilitats, descàrregues i bloc `autor`), `act010-projectes.html` (galeria en Flexbox, taula comparativa, àudio `<audio>`, detalls i col·laboració) i `act010-contacte.html` (formulari `POST` amb `required`, `minlength`, `maxlength` i casella de condicions).
+* **3 pàgines enllaçades:** `index.html` (presentació, habilitats, descàrregues i bloc `autor`), `projectes.html` (galeria en Flexbox, taula comparativa, àudio `<audio>`, detalls i col·laboració) i `contacte.html` (formulari `POST` amb `required`, `minlength`, `maxlength` i casella de condicions).
 * **Full d'estil compartit (`estils.css`):** variables a `:root`/`html`, `scroll-behavior: smooth`, taula amb embolcall scrollable, submenús interns i punts de tall a `768px` i `1024px`.
 * **Recursos externs:** carpeta `../recursos/` (imatges, PDF/HTML de descàrrega i àudio MP3).
 
-**Resolucions:**
-- **Etiquetes que s'han fet servir:** [act010-etiquetes.md](./Act010/act010-etiquetes.md)
-- **Índex:** [act010-index.html](./Act010/act010-index.html)
-- **Projectes:** [act010-projectes.html](./Act010/act010-projectes.html)
-- **Contacte:** [act010-contacte.html](./Act010/act010-contacte.html)
-- **Estils CSS:** [estils.css](./Act010/estils.css)
+**Resolucions:** Veure les resolucions de cada un després de practicar-lo per tu mateix.
+
+- **Flexbox:** Ha de quedar una cosa semblant per [mòbil](./recursos/029_390px_mobil.png), per [tauleta](./recursos/030_768px_tauleta.png) i per [escriptori](./recursos/031_1366px_escriptori.png).
+- **Etiquetes que s'han fet servir:** [act013-etiquetes.md](./Act013/act013-etiquetes.md)
+- **Índex:** [act013-index.html](./Act013/act013-index.html)
+- **Projectes:** [act013-projectes.html](./Act013/act013-projectes.html)
+- **Contacte:** [act013-contacte.html](./Act013/act013-contacte.html)
+- **Estils CSS:** [estils.css](./Act013/estils.css)
+
 
