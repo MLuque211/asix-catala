@@ -109,10 +109,10 @@ Respon les preguntes següents per repassar els conceptes clau del tema. Pots de
    * 5è:
    * 6è:
 
-   * El gestor d'arrencada executa el POST
+   * La BIOS/UEFI executa el POST
    * S'inicien els serveis del sistema
    * Es tria el dispositiu d'arrencada
-   * El kernel inicialitza la BIOS/UEFI
+   * S'inicialitza la BIOS/UEFI
    * S'executa el gestor d'arrencada
    * Es carrega el kernel a la RAM
 
@@ -361,13 +361,13 @@ Respon les preguntes següents per repassar els conceptes clau del tema. Pots de
 15. **a. Carregar el kernel del sistema operatiu a la RAM.** — Aquesta tasca correspon al gestor d'arrencada (*bootloader*), no al firmware BIOS/UEFI.
 16. **c. Una impressora multifunció.** — Combina entrada (escàner) i sortida (impressora).
 17. **a. Sí, si el port Thunderbolt és compatible amb USB.** — Els ports Thunderbolt moderns (especialment TB3/TB4/TB5 sobre USB-C) integren compatibilitat amb USB.
-18. **Ordre lògic real (amb nota d'errada del test):**
-    * **1r:** *El kernel inicialitza la BIOS/UEFI* *(errada de l'enunciat: en realitat la BIOS/UEFI s'executa abans del kernel)*.
-    * **2n:** *El gestor d'arrencada executa el POST* *(errada de l'enunciat: en realitat el POST l'executa la BIOS/UEFI abans del bootloader)*.
+18. **Ordre lògic:**
+    * **1r:** S'inicialitza la BIOS/UEFI
+    * **2n:** La BIOS/UEFI executa el POST
     * **3r:** Es tria el dispositiu d'arrencada.
     * **4t:** S'executa el gestor d'arrencada.
     * **5è:** Es carrega el kernel a la RAM.
-    * **6è:** S'inicien els serveis del sistema. *(Nota: la seqüència tècnica correcta és: BIOS/UEFI → POST → selecció del dispositiu → bootloader → càrrega del kernel a RAM → serveis del sistema).*
+    * **6è:** S'inicien els serveis del sistema.
 19. **b, e** — La reducció tèrmica (*thermal throttling*) per mal muntatge del dissipador i la competència d'altres processos afecten directament el rendiment de CPU.
 20. **a. Que fa 5600 milions de transferències per segon.** — La velocitat DDR es mesura en MT/s (megatransferències per segon), no en freqüència real de rellotge simple.
 21. **c. Distribució A: requereix 2 GB de RAM i 12 GB de disc.** — Si el disc és de 16 GB i se'n reserven 4 GB per a dades, queden exactament **12 GB** per al sistema (`16 - 4 = 12 GB`). La distribució C (13 GB) no hi cap, la D demana una partició addicional de 5 GB (13 GB en total) i la B exigeix UEFI.
