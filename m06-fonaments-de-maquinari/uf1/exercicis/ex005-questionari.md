@@ -344,27 +344,33 @@ Respon les preguntes següents per repassar els conceptes clau del tema. Pots de
 <details>
 <summary>Veure totes les solucions</summary>
 
-1. **a. ALU.** — Els desplaçaments de bits són operacions lògiques que executa la Unitat Aritmeticològica (ALU).
-2. **a. Infrarojos.** — L'IrDA requereix línia de visió directa i no travessa parets ni obstacles.
-3. **16** — Ja hi ha 16 GB (2 × 8 GB). Per arribar a 48 GB falten 32 GB, repartits en 2 mòduls iguals: 16 GB cadascun.
-4. **b. El DMA pot transferir dades utilitzant buffers de memòria.** — El DMAC mou blocs entre perifèrics i RAM, sovint recolzant-se en buffers temporals per absorbir diferències de ritme.
-5. **d. Es poden perdre dades.** — Un *overrun* es produeix quan el buffer s'omple més ràpid del que es buida i les dades entrants se sobreescriuen o es perden.
-6. **d. Poden diferenciar la velocitat o el controlador dels ports.** — No hi ha un codi universal obligatori, però els fabricants solen distingir ports per generació/controlador.
-7. **b. La font no dona prou potència per a tot l'equip.** — Quan CPU i GPU sumen el seu pic de consum, una font insuficient o defectuosa pot provocar apagada sobtada per protecció.
-8. **c. NVME** — NVMe és un protocol de comunicació, no un format físic ni un tipus de connexió (a diferència de SATA, M.2 o PCI).
-9. **GRUB** — És el gestor d'arrencada més estès a Linux (tot i que també existeixen alternatives com systemd-boot).
+ 1. **a. ALU.** — Els desplaçaments de bits són operacions lògiques que executa la Unitat Aritmeticològica (ALU).
+ 2. **a. Infrarojos.** — L'IrDA requereix línia de visió directa i no travessa parets ni obstacles.
+ 3. **16** — Ja hi ha 16 GB (2 × 8 GB). Per arribar a 48 GB falten 32 GB, repartits en 2 mòduls iguals: 16 GB cadascun.
+ 4. **b. El DMA pot transferir dades utilitzant buffers de memòria.** — El DMAC mou blocs entre perifèrics i RAM, sovint recolzant-se en buffers temporals per absorbir diferències de ritme.
+ 5. **d. Es poden perdre dades.** — Un *overrun* es produeix quan el buffer s'omple més ràpid del que es buida i les dades entrants se sobreescriuen o es perden.
+ 6. **d. Poden diferenciar la velocitat o el controlador dels ports.** — No hi ha un codi universal obligatori, però els fabricants solen distingir ports per generació/controlador.
+ 7. **b. La font no dona prou potència per a tot l'equip.** — Quan CPU i GPU sumen el seu pic de consum, una font insuficient o defectuosa pot provocar apagada sobtada per protecció.
+ 8. **c. NVME** — NVMe és un protocol de comunicació, no un format físic ni un tipus de connexió (a diferència de SATA, M.2 o PCI).
+ 9. **GRUB** — És el gestor d'arrencada més estès a Linux (tot i que també existeixen alternatives com systemd-boot).
 10. **c. Substituir el disc HDD per un SSD.** — Amb CPU i RAM sobrades i un HDD lent, l'emmagatzematge és el coll d'ampolla principal en arrencades i càrrega d'aplicacions.
-11. **c. Els dos mòduls no són compatibles entre ells.** — Cada mòdul funciona sol al sòcol 1, així que el problema més habitual en combinar-los és la incompatibilitat entre mòduls (o limitació de configuració).
+11. **c. Els dos mòduls no són compatibles entre ells.** / **f. El sòcol 2 és defectuós.** — Cada mòdul s'ha provat *només* al sòcol 1, així que la fallada pot ser tant per incompatibilitat entre mòduls (**c**) com per un problema físic al sòcol 2 (**f**).
 12. **c. ADD 110, 111** — En la sintaxi de la Màquina Senzilla (`ADD F, D`), `F` és l'adreça origen i `D` és l'adreça destí on s'acumula la suma.
 13. **a. Unitats d’E/S** — Els perifèrics i unitats d'E/S són exteriors al nucli de la CPU; els registres, la cau L3 i l'ALU sí que en formen part.
 14. **c. Adreçar la memòria** — El MUX selecciona quina adreça de 7 bits (`PC`, `0`, `F` o `D`) s'envia a la RAM en cada cicle.
 15. **a. Carregar el kernel del sistema operatiu a la RAM.** — Aquesta tasca correspon al gestor d'arrencada (*bootloader*), no al firmware BIOS/UEFI.
 16. **c. Una impressora multifunció.** — Combina entrada (escàner) i sortida (impressora).
 17. **a. Sí, si el port Thunderbolt és compatible amb USB.** — Els ports Thunderbolt moderns (especialment TB3/TB4/TB5 sobre USB-C) integren compatibilitat amb USB.
-18. **1r:** El kernel inicialitza la BIOS/UEFI *(errada de l'enunciat: en realitat la BIOS/UEFI s'executa abans del kernel)*; **2n:** El gestor d'arrencada executa el POST *(idem: el POST l'executa la BIOS/UEFI abans del bootloader)*; **3r:** Es tria el dispositiu d'arrencada; **4t:** S'executa el gestor d'arrencada; **5è:** Es carrega el kernel a la RAM; **6è:** S'inicien els serveis del sistema. *(Nota: en l'enunciat original hi ha dues frases contradictòries del qüestionari; l'ordre lògic real de l'arrencada és: POST/BIOS/UEFI → selecció del dispositiu → bootloader → càrrega del kernel a RAM → serveis del sistema).*
+18. **Ordre lògic real (amb nota d'errada del test):**
+    * **1r:** *El kernel inicialitza la BIOS/UEFI* *(errada de l'enunciat: en realitat la BIOS/UEFI s'executa abans del kernel)*.
+    * **2n:** *El gestor d'arrencada executa el POST* *(errada de l'enunciat: en realitat el POST l'executa la BIOS/UEFI abans del bootloader)*.
+    * **3r:** Es tria el dispositiu d'arrencada.
+    * **4t:** S'executa el gestor d'arrencada.
+    * **5è:** Es carrega el kernel a la RAM.
+    * **6è:** S'inicien els serveis del sistema. *(Nota: la seqüència tècnica correcta és: BIOS/UEFI → POST → selecció del dispositiu → bootloader → càrrega del kernel a RAM → serveis del sistema).*
 19. **b, e** — La reducció tèrmica (*thermal throttling*) per mal muntatge del dissipador i la competència d'altres processos afecten directament el rendiment de CPU.
 20. **a. Que fa 5600 milions de transferències per segon.** — La velocitat DDR es mesura en MT/s (megatransferències per segon), no en freqüència real de rellotge simple.
-21. **a. Distribució C: requereix 1 GB de RAM i 13 GB de disc.** — Queden `16 - 4 = 12 GB` per al sistema (o amb les dades de l'enunciat, cal revisar el marge del qüestionari; la D demana partició addicional de 5 GB, la B exigeix UEFI i la A demana 2 GB justos sense marge).
+21. **c. Distribució A: requereix 2 GB de RAM i 12 GB de disc.** — Si el disc és de 16 GB i se'n reserven 4 GB per a dades, queden exactament **12 GB** per al sistema (`16 - 4 = 12 GB`). La distribució C (13 GB) no hi cap, la D demana una partició addicional de 5 GB (13 GB en total) i la B exigeix UEFI.
 22. **a. Per determinar la compatibilitat física entre el dispositiu i la ranura.** — Les osques (*keys*) eviten inserir un dispositiu en una ranura físicament incompatible.
 23. **Fals.** — Fer *Clear CMOS* esborra els paràmetres de configuració guardats, no reverteix la versió del firmware Flash.
 24. **a, c, g, h** — Per avaluar el sosteniment de prestacions cal vigilar ventilació, temperatura, freqüència real (per detectar *throttling*) i càrrega per nucli.
@@ -376,7 +382,7 @@ Respon les preguntes següents per repassar els conceptes clau del tema. Pots de
 30. **a. Són més econòmics per unitat de capacitat (€/GB).** — El cost per gigabyte continua sent el principal avantatge dels HDD.
 31. **f, g, h** — Sense alimentació principal (`ATX 24 pins`), sense font activa/endollada o sense el polsador (`Power SW`) ben connectat, l'equip ni tan sols arrenca.
 32. **a. L’adreça de la següent instrucció que s’ha d’executar.** — El *Program Counter* apunta a la propera posició d'instrucció.
-33. **No es pot confirmar des de la captura** — La imatge `ra1-ex005-064.png` no és visible en el context proporcionat; cal revisar el fitxer original per identificar els connectors exactes.
+33. **a. 1 HDMI, 2 DVI, 1 VGA** — A la placa posterior es veuen clarament un port HDMI a l'esquerra, dos connectors DVI centrals i un port VGA blau a la dreta.
 34. **c. Activar el WPS.** — El WPS afegeix una superfície d'atac coneguda i es recomana desactivar-lo.
 35. **a. PCIe NVMe.** — Aprofita carrils PCIe directes i un protocol pensat per a emmagatzematge d'alta paral·lelització.
 36. **a. Els bits es transmeten seqüencialment per un canal de dades.** — A diferència del bus paral·lel, envia els bits un rere l'altre.
@@ -386,7 +392,7 @@ Respon les preguntes següents per repassar els conceptes clau del tema. Pots de
 40. **a. Poden utilitzar la interfície SATA o PCIe.** — M.2 és el format físic; la interfície depèn del dispositiu i de la ranura.
 41. **b. El SSD M.2 utilitza la interfície SATA i no PCIe (NVMe).** — Si va per SATA, queda limitat al mateix sostre que un SSD de 2,5" SATA.
 42. **b. Ampliar la quantitat de memòria RAM.** — Amb RAM saturada i paginació intensiva al disc, ampliar capacitat redueix el coll d'ampolla.
-43. **No es pot confirmar des de la captura** — La imatge `ra1-ex005-065.png` no és visible en el context proporcionat.
+43. **c. Targeta de so amb bus PCI.** — El connector inferior és un bus PCI convencional (no PCIe), amb les múltiples connexions d'àudio i sortida òptica al suport.
 44. **Gestor d'arrencada (bootloader)** — Per exemple GRUB a Linux o Windows Boot Manager.
 45. **a. en dos canals diferents d'un sistema compatible.** — Per activar el *dual channel* cal repartir els mòduls entre canals diferents, no concentrar-los en un sol canal.
 46. **b. Perquè no se solapen entre ells.** — Evita interferències entre canals adjacents en la banda de 2,4 GHz.
@@ -396,6 +402,6 @@ Respon les preguntes següents per repassar els conceptes clau del tema. Pots de
 50. **d. El dissipador no fa bon contacte amb la CPU.** — Si no hi ha bona transmissió tèrmica (o pasta/pressió correctes), la temperatura puja de cop.
 51. **b. Polling, IRQ, DMA i buffering.** — Són els mecanismes principals d'atenció, notificació, transferència i esmorteïment.
 52. **Capacitat total instal·lada:** `32` GB (8 + 8 + 16; el mòdul DDR3 no encaixa en sòcols DDR4) — **Velocitat habitual:** `2666` MT/s (la memòria s'ajusta a la freqüència comuna més baixa dels mòduls instal·lats).
-53. **No es pot confirmar des de la captura** — La imatge `ra1-ex005-066.png` no és visible en el context proporcionat.
+53. **d. Targeta de xarxa amb bus PCIe x4.** — És una adaptadora de xarxa dual RJ-45 amb vora de connexió PCIe x4.
 
 </details>

@@ -1,39 +1,3 @@
-
-<style>
-table {
-  border-collapse: collapse;
-  width: 100%;
-  margin: 1.25rem 0;
-  font-size: 0.95rem;
-  line-height: 1.45;
-  color: #1f2328;
-  background-color: #ffffff;
-}
-
-th,
-td {
-  border: 1px solid #d0d7de;
-  padding: 0.55rem 0.85rem;
-  text-align: center;
-  vertical-align: middle;
-}
-
-th {
-  background-color: #f6f8fa;
-  font-weight: 600;
-  color: #1f2328;
-  border-bottom-width: 2px;
-}
-
-tbody tr:nth-child(even) {
-  background-color: #f9fbfc;
-}
-
-tbody tr:hover {
-  background-color: #eef4fa;
-}
-</style>
-
 # RA1 - Arquitectura de sistemes
 Aquest mòdul es dedica a l'estudi de l'estructura, composició, funcionament i organització dels components físics (*hardware*) que constitueixen un sistema informàtic o ordinador, així com a la interacció entre aquests components i el programari (*software*) de nivell més baix (com el sistema operatiu o el *firmware*/BIOS).
 
