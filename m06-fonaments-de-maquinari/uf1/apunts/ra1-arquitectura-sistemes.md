@@ -295,6 +295,7 @@ Tot i que el principi bàsic de **fetch – decode – execute** es conserva, le
 Podeu practicar i fer l'activitat amb aquesta [pàgina web](https://ms.udg.edu/).
 
 Fes l'[activitat 1](../practiques/ra1-activitat1.md) per practicar els conceptes.
+- Aquest és el [resultat](../practiques/Fetes/ra1-activitat1-feta.md) de la pràctica.
 
 Respon el [qüestionari 2](../exercicis/ex002-questionari.md) per consolidar els conceptes del tema.
 
@@ -382,12 +383,14 @@ En síntesi, el subsistema d'E/S combina **Polling/IRQ** (notificació), **DMA i
 ## Exercicis d'autoavaluació
 
 Fes l'[activitat 2](../practiques/ra1-activitat2.md) per practicar els conceptes.
+- Aquest és el [resultat](../practiques/Fetes/ra1-activitat2-feta.md) de la pràctica.
 
 Respon el [qüestionari 3](../exercicis/ex003-questionari.md) per consolidar els conceptes del tema.
 
 Respon el [qüestionari 4](../exercicis/ex004-questionari.md) per consolidar els conceptes del tema.
 
 Fes l'[activitat 3](../practiques/ra1-activitat3.md) per practicar els conceptes.
+- Aquest és el [resultat](../practiques/Fetes/ra1-activitat3-feta.md) de la pràctica.
 
 ## 9. Comunicacions sense fils entre dispositius
 Les **comunicacions sense fils** permeten la transmissió de dades mitjançant **ones electromagnètiques** (principalment radiofreqüències i microones, o llum infraroja en casos molt concrets) utilitzant l'aire com a medi no guiat. S'emmarquen dins del mòdul M0371 (CA 1.9) i ofereixen mobilitat, flexibilitat, desplegament ràpid i menor cost de cablejat, a canvi de reptes com interferències, atenuació per obstacles, ample de banda compartit, latència variable i més exposició a amenaces de seguretat.
