@@ -35,7 +35,7 @@ Qüestionari d'orientació i debat preparatori per a l'elaboració de la fitxa p
 4. Què diríeu que demana de vosaltres el vostre sector professional?</strong></summary>
 
 <details>
-<summary><b>🔍 Veure resposta</b></summary>
+<summary>🔍 Veure resposta</summary>
 
 * **Nivell tècnic (Aptituds):** Domini rigorós dels procediments de treball, acompliment de les normatives de seguretat i qualitat, i destresa en l'ús d'equipament i eines pròpies de la professió.
 * **Nivell personal i social (Actituds):** Proactivitat, responsabilitat, compromís ètic, capacitat de resolució de problemes i aptitud per integrar-se eficaçment en equips de treball.

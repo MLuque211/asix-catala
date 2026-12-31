@@ -235,7 +235,7 @@ Consisteixen en la presència d'éssers vius o substàncies derivades d'ells que
 #### 6.1 Recursos i documentació de referència
 Per a la preparació de la presentació oral i la consulta d'exemples resolts, tens a la teva disposició els següents recursos:
 - Recursos generals: Guia d'accés als [recursos](../../Recursos/README.md) per a la cerca d'informació complementària.
-- Exemple de presentació: Consulta el [resultat de la presentació oral](./Documentació/ra2-psicosociologia-i-condicions-psicosocials.pdf) resolta com a model de referència per al teu treball.
+- Exemple de presentació: Consulta el [resultat de la presentació oral](../practiques/ra2-projecte2-presentacio-oral.pdf) resolta com a model de referència per al teu treball.
 
 ## **7. Psicosociologia i condicions psicosocials**
 
