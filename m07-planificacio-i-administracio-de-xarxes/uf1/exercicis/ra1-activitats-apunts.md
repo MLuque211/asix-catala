@@ -1,8 +1,6 @@
-# 1. Activitats del ra1
+# Activitats del ra1
 
-## 1.1 Elements i classificació de xarxes
-
-### Activitat: elements d'una xarxa
+## 1. Elements i classificació de xarxes
 
 Una empresa disposa de 25 ordinadors, dues impressores, dos punts d’accés, dos *switches*, un router i una connexió de fibra amb l’operador.
 
@@ -35,9 +33,7 @@ Una empresa disposa de 25 ordinadors, dues impressores, dos punts d’accés, do
 
 </details>
 
-## 1.2 Models OSI i TCP/IP
-
-### Activitat: correspondència de capes
+## 2. Models OSI i TCP/IP (correspondència de capes)
 
 Completa la taula indicant la capa del model didàctic, la capa OSI i la capa TCP/IP corresponents:
 
@@ -63,9 +59,7 @@ Completa la taula indicant la capa del model didàctic, la capa OSI i la capa TC
 
 </details>
 
-## 1.3 Encapsulament
-
-### Activitat: ordre de les PDU
+## 3. Encapsulament (ordre de les PDU)
 
 Ordena els elements següents des de l’aplicació fins al medi físic: paquet IPv4, bits, dades HTTP, trama Ethernet i segment TCP. Després indica quina informació principal afegeix cada capa i dibuixa l’encapsulament amb capses niades.
 
@@ -93,9 +87,7 @@ Ordena els elements següents des de l’aplicació fins al medi físic: paquet 
 
 </details>
 
-## 1.4 Part MAC d'Ethernet
-
-### Activitat: capçalera Ethernet
+## 4. Part MAC d'Ethernet (capçalera Ethernet)
 
 Interpreta els primers 14 bytes de la trama següent:
 
@@ -136,9 +128,7 @@ Els primers 14 bytes d'una capçalera Ethernet II es distribueixen així:
 
 </details>
 
-## 1.5 Part PHY d'Ethernet
-
-### Activitat: variants Ethernet
+## 5. Part PHY d'Ethernet (variants Ethernet)
 
 Relaciona cada variant amb el medi i la tècnica principal:
 
@@ -162,9 +152,9 @@ Utilitza aquests conceptes: parell trenat, fibra, Manchester, 4B/5B, MLT-3, 8b/1
 
 </details>
 
-## 1.6 Codificacions i senyalitzacions
+## 6. Codificacions i senyalitzacions
 
-### Activitat
+### Activitat 1
 
 **Donada la seqüència de bits 0100110, genera el cronograma de la seqüència codificada amb Manchester.** Per crear la codificació de la seqüència de bits 0100110 hem de tenir en compte que Manchester especifica flanc de baixada pels valors 0 i de pujada pels valors 1. Per tant, en el nostre exemple tindrem:
 
@@ -186,7 +176,7 @@ I el cronograma seria el següent:
 
 </details>
 
-### Activitat
+### Activitat 2
 
 **Donada la seqüència de bits 0100110, genera el cronograma de la seqüència codificada amb Manchester diferencial, tenint en compte que la senyal comença amb valor baix (0)** Per crear la codificació de la seqüència de bits 0100110 hem de tenir en compte que Manchester diferencial especifica doble transició en cas que el bit sigui 0 i una transició a meitat del tic en cas de que el valor sigui 1. Per tant, en el nostre exemple tindrem:
 
@@ -206,9 +196,7 @@ I el cronograma seria el següent:
 
 </details>
 
-## 1.7 CSMA/CD i CSMA/CA
-
-### Activitat: accés al medi
+## 7. CSMA/CD i CSMA/CA (accés al medi)
 
 Respon les següents preguntes:
 
@@ -243,9 +231,7 @@ Respon les següents preguntes:
 
 </details>
 
-## 1.8 Capçalera IPv4
-
-### Activitat: capçalera IPv4
+## 8. Capçalera IPv4
 
 Donats els primers 20 bytes d’una capçalera IPv4:
 
@@ -311,9 +297,7 @@ Desglossem els 20 bytes de la capçalera IPv4:
 
 </details>
 
-## 1.9 Capçalera UDP
-
-### Activitat: capçalera UDP
+## 9. Capçalera UDP
 
 Interpreta la capçalera i indica:
 
@@ -360,8 +344,6 @@ La capçalera UDP té sempre 8 bytes dividits en 4 camps de 2 bytes cadascun:
 </details>
 
 ## 1.10 Capçalera TCP
-
-### Activitat: capçalera TCP
 
 Interpreta els bytes i indica:
 
@@ -416,9 +398,7 @@ Desglossem els 20 bytes de la capçalera TCP:
 
 </details>
 
-## 1.11 Exercicis hexadecimals integrats
-
-### Activitat: integració de conceptes
+## 1.11 Exercicis hexadecimals integrats (integració de conceptes)
 
 Una empresa petita disposa d’una oficina principal i un magatzem situat en un altre municipi. A l’oficina hi ha ordinadors, impressores de xarxa, punts d’accés Wi-Fi, un *switch* i un *router*. Els dos centres s’han de comunicar per Internet.
 

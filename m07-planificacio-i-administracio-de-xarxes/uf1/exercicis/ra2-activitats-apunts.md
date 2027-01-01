@@ -1,8 +1,8 @@
-# 1. Activitats del ra2
+# Activitats del ra2
 
-## 1.1 activitat guiada
+## 1. Activitat guiada
 
-### Activitat: Pla VLSM i comunicació ARP
+### 1.1 Pla VLSM i comunicació ARP
 
 Una empresa disposa de la xarxa 192.168.50.0/24 i necessita:
 
@@ -57,9 +57,9 @@ Realitza les tasques següents:
 
 </details>
 
-### 1.2 Activitat de repàs
+### 2. Activitat de repàs
 
-#### 1.2 Adreçament, màscares i subnetting
+#### 2.1 Adreçament, màscares i subnetting
 
 1. Per a 192.168.4.213/24, calcula l'adreça de xarxa, el broadcast i el rang de hosts.
 2. Indica si 172.16.20.10/20 i 172.16.31.200/20 pertanyen a la mateixa xarxa. Justifica-ho.
@@ -110,7 +110,7 @@ El rang 10.10.0.240–255 queda disponible.
 
 </details>
 
-#### 1.3 Entrega de paquets i ARP
+#### 2.2 Entrega de paquets i ARP
 
 6. Un host té 192.168.1.20/24 i passarel·la 192.168.1.1. Indica a quina MAC dirigirà la trama quan vulgui comunicar-se amb: (a) 192.168.1.80 (b) 192.168.2.80 (c) 8.8.8.8.
 7. Explica la diferència entre ARP Request i ARP Reply.
