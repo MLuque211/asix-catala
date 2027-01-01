@@ -1,36 +1,3 @@
-Mòdul professional: Xarxes de computadors
-
-# Xarxes de computadors
-
-Apunts, procediments i activitats per a ASIX
-
-```text
-+----------+      +----------+      
-|  Switch  | ---> |  Router  | ---> ( IP )
-+----+-----+      +----------+      
-  |  |  |
-  |  |  +-----------+
-  |  +-----+        |
-  v        v        v
-[Host]   [Host]   [Host]
-```
-
-Administració de Sistemes Informàtics en Xarxa (ASIX)
-
-Apunts proporcionats per: Jaume Fernandez (versió 1.5)
-
-# Com utilitzar aquests apunts
-
-Aquest llibre combina explicacions, taules, figures, configuracions de terminal i activitats. La jerarquia visual no depèn només del color: els títols, les vores i el contrast també permeten llegir-lo correctament en escala de grisos.
-
-> **Idea clau:** Una **idea clau** concentra el concepte imprescindible abans de continuar.
-
-> **Activitat aplicació** Les activitats serveixen per relacionar la teoria amb una situació de xarxa realista.
-
-> **Atenció:** La caixa d’**atenció** assenyala confusions freqüents, limitacions o comprovacions essencials.
-
-> **Exemple: figures del material** Les figures del document original es carregaran automàticament quan les carpetes `imatges/` i `TeX_files/` siguin al mateix directori que aquest fitxer. Mentre no estiguin disponibles, es mostra un marcador de posició amb el nom de cada recurs, sense interrompre la compilació.
-
 # Índex
 
 * [RA1](#ra1)
@@ -1488,18 +1455,18 @@ La destinació utilitza aquests camps per reconstruir el paquet original. Si fal
 
 > **Exemple:** **Donada la següent captura de xarxa en format hexadecimal, indica el valor dels camps que es demanen a continuació.**
 >
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 00 | 25 | 96 | FF | FE | 12 | 3C | 52 | 82 | AA | 10 | 09 | 08 |
-| 00 | 45 | 00 | 00 | 74 | 4A | 3C | 20 | 12 | 40 | 06 | 25 | 07 |
-| 0A | 14 | 1E | 28 | C0 | A8 | 02 | 4B | DE | AD | BE | EF | 01 |
-| 85 | 45 | 04 | 97 | ED | 80 | 55 | 40 | 1E | 9F | 1F | 62 | F0 |
-| 71 | C4 | 23 | 88 | 83 | DC | A4 | 01 | D9 | 40 | 8F | 02 | D8 |
-| D3 | 94 | 43 | 2B | 48 | E3 | 01 | 4A | 7F | 95 | 59 | 41 | 15 |
-| DA | EC | 22 | 74 | 0E | 4C | E1 | F0 | 55 | 48 | A3 | 8F | 64 |
-| 92 | 26 | D9 | 29 | FC | A5 | 5E | AF | 20 | 9E | 9E | C4 | 83 |
-| F2 | EE | 1E | E7 | 30 | ED | A4 | DF | DC | E5 | FE | F3 | 1E |
-| 31 | 36 | 3D | A1 | 31 | E3 | 5C | 6E | E2 | F6 | 9F | 0A | 29 |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+> | 00 | 25 | 96 | FF | FE | 12 | 3C | 52 | 82 | AA | 10 | 09 | 08 |
+> | 00 | 45 | 00 | 00 | 74 | 4A | 3C | 20 | 12 | 40 | 06 | 25 | 07 |
+> | 0A | 14 | 1E | 28 | C0 | A8 | 02 | 4B | DE | AD | BE | EF | 01 |
+> | 85 | 45 | 04 | 97 | ED | 80 | 55 | 40 | 1E | 9F | 1F | 62 | F0 |
+> | 71 | C4 | 23 | 88 | 83 | DC | A4 | 01 | D9 | 40 | 8F | 02 | D8 |
+> | D3 | 94 | 43 | 2B | 48 | E3 | 01 | 4A | 7F | 95 | 59 | 41 | 15 |
+> | DA | EC | 22 | 74 | 0E | 4C | E1 | F0 | 55 | 48 | A3 | 8F | 64 |
+> | 92 | 26 | D9 | 29 | FC | A5 | 5E | AF | 20 | 9E | 9E | C4 | 83 |
+> | F2 | EE | 1E | E7 | 30 | ED | A4 | DF | DC | E5 | FE | F3 | 1E |
+> | 31 | 36 | 3D | A1 | 31 | E3 | 5C | 6E | E2 | F6 | 9F | 0A | 29 |
 >
 > La taula mostra la representació en hexadecimal d'un paquet transmès per la xarxa. El fet que estigui en hexadecimal ens indica que cada dígit son 4 bits, i per tant el conjunt de dos dígits son 8 bits, un byte. Per tant, cada cel·la de la taula és un byte. Segons l'encapsulament de les trames, estem davant la captura d'una trama ethernet, per tant el primer que trobarem serà la capçalera ethernet, a continuació vindran les dades que transporta la trama. Els primers bytes de les dades que transporta la trama serà la capçalera del paquet IP que transporta. Per tant, tindrem els primers bytes corresponents a la capçalera ethernet, i just acabar tindrem els bytes de la capçalera IP. A partir d'aquí i tenint en compte els camps de les capçaleres Ethernet i IP podem anar deduint els valors de cada camp.
 >
