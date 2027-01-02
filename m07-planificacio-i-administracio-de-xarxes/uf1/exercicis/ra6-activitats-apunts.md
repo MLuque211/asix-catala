@@ -108,8 +108,30 @@ SW2(config)# spanning-tree vlan 10,20 root secondary
 
 <details><summary><strong>Veure solució</strong></summary>
 
-Amb les prioritats indicades, SW2 és l'arrel. Els enllaços redundants romanen disponibles, però almenys un port queda en estat alternatiu per evitar el bucle. L'ordre simplificada és *spanning-tree vlan 10 root primary*.
+### 1. Quin commutador és l'arrel (*Root Bridge*)?
+* L'elecció del *Root Bridge* en STP es basa en el **Bridge ID (BID)** més baix, format per la prioritat (més l'identificador de VLAN en PVST+) i l'adreça MAC.
+* En primer lloc es compara la prioritat:
+  * **SW2:** *24576* *(la més baixa)*
+  * **SW3:** *28672*
+  * **SW1:** *32768* *(per defecte)*
+* Per tant, el commutador arrel és **SW2**.
+
+### 2. Paper del camí redundant
+* Un **camí redundant** ofereix tolerància a fallades i alta disponibilitat a la xarxa de capa 2.
+* En condicions normals, STP **bloqueja** un dels ports de l'enllaç redundant (estat *Blocking* / *Alternate*) per evitar **bucles de capa 2**, tempestes de difusió (*broadcast storms*) i inestabilitat a la taula d'adreces MAC.
+* Si un dels enllaços actius falla, STP detecta la caiguda, recalcula l'arbre i **desbloqueja** el camí redundant per restablir la connectivitat automàticament.
+
+### 3. Ordre per convertir SW1 en arrel principal de la VLAN 10
+
+```text
+SW1> enable
+SW1# configure terminal
+SW1(config)# spanning-tree vlan 10 root primary
+```
+
+*(Aquesta ordre fa que Cisco IOS ajusti automàticament la prioritat de la VLAN 10 per sota de la de l'arrel actual —en aquest cas, a *20480*—. Alternativament, es pot fixar manualment amb un múltiple de 4096 més baix, com per exemple *spanning-tree vlan 10 priority 4096*.)*
 
 </details>
+
 
 

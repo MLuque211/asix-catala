@@ -18,6 +18,7 @@
     * [6.11.3 Configuració del segon commutador](#6113-configuració-del-segon-commutador)
     * [6.11.4 Comprovació de l'agregació](#6114-comprovació-de-lagregació)
     * [6.11.5 Relació amb STP](#6115-relació-amb-stp)
+  * [6.12 Activitats del tema](#612-activitats-del-tema)
 
 # RA6
 
@@ -223,3 +224,7 @@ Group  Port-channel  Protocol    Ports
 L'agregació d'enllaços és especialment important en el mateix context en què estudiem STP: les connexions redundants entre commutadors. La diferència és que, amb STP, alguns ports poden quedar bloquejats per evitar bucles, mentre que amb un *Port-channel* diversos cables físics es presenten com un sol enllaç lògic.
 
 Això permet aprofitar més d'un enllaç físic entre commutadors sense que STP interpreti aquests cables com camins independents que podrien generar un bucle.
+
+### 6.12 Activitats del tema
+
+Aquí tens [activitats](../exercicis/ra6-activitats-apunts.md) per repassar els apunts.

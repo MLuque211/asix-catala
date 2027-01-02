@@ -13,7 +13,7 @@
     * [5.8.1 Verificació](#581-verificació)
   * [5.9 Comprovació de la connectivitat](#59-comprovació-de-la-connectivitat)
   * [5.10 Errors habituals](#510-errors-habituals)
-  * [5.11 Solucions orientatives](#511-solucions-orientatives)
+  * [5.11 Activitats del tema](#511-activitats-del-tema)
 
 # RA5
 
@@ -130,3 +130,7 @@ show mac address-table vlan 10     MAC apreses dins de la VLAN 10.
 * la VLAN nativa no coincideix
 * les adreces IP pertanyen a subxarxes incorrectes
 * s’intenta comunicar VLAN diferents sense passarel·la de capa 3.
+
+### 5.11 Activitats del tema
+
+Aquí tens [activitats](../exercicis/ra5-activitats-apunts.md) per repassar els apunts.

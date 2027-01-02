@@ -12,7 +12,7 @@
   * [4.6 Adreça IP de gestió](#46-adreça-ip-de-gestió)
   * [4.7 Accés remot mitjançant SSH](#47-accés-remot-mitjançant-ssh)
   * [4.8 Procediment de diagnòstic](#48-procediment-de-diagnòstic)
-  * [4.9 Solucions orientatives](#49-solucions-orientatives)
+  * [4.9 Activitats del tema](#49-activitats-del-tema)
 
 # RA4
 
@@ -158,3 +158,7 @@ Davant d'un port que no funciona, comprova en aquest ordre:
 5. aprenentatge de la MAC
 6. adreçament IP de l'host
 7. proves amb ping i ordres *show*.
+
+### 4.9 Activitats del tema
+
+Aquí tens [activitats](../exercicis/ra4-activitats-apunts.md) per repassar els apunts.
